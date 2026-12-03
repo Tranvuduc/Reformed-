@@ -1,8 +1,8 @@
 {
  "module": "reformed-answers",
- "source": "Helper-AI drafts — Round 1 verified 2026-11-06; Round 5 (10 answers) verified 2026-11-07",
+ "source": "Helper-AI drafts — Round 1 verified 2026-11-06; Round 5 (10 answers) verified 2026-11-07; Day 2 seeker Q&A (20 answers) added 2026-12-03",
  "label": "Nội dung AI soạn, chưa duyệt",
- "count": 95,
+ "count": 115,
  "entries": [
   {
    "slug": "tien-dinh-co-phai-so-phan-mu-quang-khong",
@@ -3817,6 +3817,515 @@
    "related_books_resolved": [],
    "review_status": "ai-unreviewed",
    "topic": "hoi-thanh"
+  },
+  {
+   "slug": "duc-chua-troi-co-that-khong",
+   "question_vi": "Đức Chúa Trời có thật không?",
+   "answer_short_vi": "Kinh Thánh bắt đầu bằng khẳng định Đức Chúa Trời là Đấng dựng nên trời đất, không phải một ý tưởng do con người nghĩ ra để an ủi mình. Người tìm kiếm được mời nhìn thế giới như tạo vật có Đấng Tạo Hóa, rồi hỏi tiếp: Đấng ấy là ai và Ngài muốn tôi biết điều gì?",
+   "body_vi": [
+    "Kinh Thánh bắt đầu bằng khẳng định Đức Chúa Trời là Đấng dựng nên trời đất, không phải một ý tưởng do con người nghĩ ra để an ủi mình. Người tìm kiếm được mời nhìn thế giới như tạo vật có Đấng Tạo Hóa, rồi hỏi tiếp: Đấng ấy là ai và Ngài muốn tôi biết điều gì?",
+    "Nền tảng Westminster: Kinh Thánh là thẩm quyền tối hậu cho đức tin và đời sống, nên câu trả lời này bắt đầu từ chính lời Kinh Thánh dưới đây."
+   ],
+   "scripture_refs": [
+    {
+     "ref_vi": "Sáng-thế Ký 1:1",
+     "text_vi": "Ban đầu Đức Chúa Trời dựng nên trời đất."
+    }
+   ],
+   "related_encyclopedia": [
+    "duc-chua-troi"
+   ],
+   "related_catechism": [
+    4
+   ],
+   "related_books": [],
+   "related_books_resolved": [],
+   "review_status": "ai-unreviewed",
+   "topic": "duc-chua-troi"
+  },
+  {
+   "slug": "vi-sao-doi-co-dau-kho",
+   "question_vi": "Vì sao đời có đau khổ?",
+   "answer_short_vi": "Kinh Thánh không nói đau khổ là tốt tự nó, cũng không bảo người đau phải giả vờ mạnh mẽ. Lời hứa là Đức Chúa Trời vẫn làm việc trong mọi sự cho người yêu mến Ngài, kể cả khi con người chưa thấy trọn bức tranh.",
+   "body_vi": [
+    "Kinh Thánh không nói đau khổ là tốt tự nó, cũng không bảo người đau phải giả vờ mạnh mẽ. Lời hứa là Đức Chúa Trời vẫn làm việc trong mọi sự cho người yêu mến Ngài, kể cả khi con người chưa thấy trọn bức tranh.",
+    "Nền tảng Westminster: Kinh Thánh là thẩm quyền tối hậu cho đức tin và đời sống, nên câu trả lời này bắt đầu từ chính lời Kinh Thánh dưới đây."
+   ],
+   "scripture_refs": [
+    {
+     "ref_vi": "Rô-ma 8:28",
+     "text_vi": "Vả, chúng ta biết rằng mọi sự hiệp lại làm ích cho kẻ yêu mến Đức Chúa Trời, tức là cho kẻ được gọi theo ý muốn Ngài đã định."
+    }
+   ],
+   "related_encyclopedia": [
+    "binh-an"
+   ],
+   "related_catechism": [
+    7
+   ],
+   "related_books": [],
+   "related_books_resolved": [],
+   "review_status": "ai-unreviewed",
+   "topic": "doi-song"
+  },
+  {
+   "slug": "an-dien-khac-nghiep-qua",
+   "question_vi": "Ân điển khác nghiệp quả thế nào?",
+   "answer_short_vi": "Phúc Âm nói sự cứu rỗi là quà tặng bởi ân điển, nhận bằng đức tin, không phải món nợ phải trả dần bằng công đức. Điều này không làm việc lành vô ích; việc lành là kết quả của đời sống mới, không phải giá mua sự tha thứ.",
+   "body_vi": [
+    "Phúc Âm nói sự cứu rỗi là quà tặng bởi ân điển, nhận bằng đức tin, không phải món nợ phải trả dần bằng công đức. Điều này không làm việc lành vô ích; việc lành là kết quả của đời sống mới, không phải giá mua sự tha thứ.",
+    "Nền tảng Westminster: Kinh Thánh là thẩm quyền tối hậu cho đức tin và đời sống, nên câu trả lời này bắt đầu từ chính lời Kinh Thánh dưới đây."
+   ],
+   "scripture_refs": [
+    {
+     "ref_vi": "Ê-phê-sô 2:8",
+     "text_vi": "Vả, ấy là nhờ ân điển, bởi đức tin, mà anh em được cứu, điều đó không phải đến từ anh em, bèn là sự ban cho của Đức Chúa Trời."
+    }
+   ],
+   "related_encyclopedia": [
+    "an-dien",
+    "duy-an-dien"
+   ],
+   "related_catechism": [
+    86
+   ],
+   "related_books": [],
+   "related_books_resolved": [],
+   "review_status": "ai-unreviewed",
+   "topic": "su-cuu-roi"
+  },
+  {
+   "slug": "con-nguoi-co-luan-hoi-khong",
+   "question_vi": "Con người có luân hồi không?",
+   "answer_short_vi": "Kinh Thánh dạy mỗi người chết một lần, rồi chịu phán xét. Vì vậy câu hỏi quan trọng không phải là kiếp sau mình sẽ thành gì, mà là hôm nay mình có được hòa thuận với Đức Chúa Trời không.",
+   "body_vi": [
+    "Kinh Thánh dạy mỗi người chết một lần, rồi chịu phán xét. Vì vậy câu hỏi quan trọng không phải là kiếp sau mình sẽ thành gì, mà là hôm nay mình có được hòa thuận với Đức Chúa Trời không.",
+    "Nền tảng Westminster: Kinh Thánh là thẩm quyền tối hậu cho đức tin và đời sống, nên câu trả lời này bắt đầu từ chính lời Kinh Thánh dưới đây."
+   ],
+   "scripture_refs": [
+    {
+     "ref_vi": "Hê-bơ-rơ 9:27",
+     "text_vi": "Theo như đã định cho loài người phải chết một lần, rồi chịu phán xét,"
+    }
+   ],
+   "related_encyclopedia": [
+    "su-song-doi-doi"
+   ],
+   "related_catechism": [
+    37
+   ],
+   "related_books": [],
+   "related_books_resolved": [],
+   "review_status": "ai-unreviewed",
+   "topic": "tan-the"
+  },
+  {
+   "slug": "tho-cung-to-tien",
+   "question_vi": "Thờ cúng tổ tiên có được không?",
+   "answer_short_vi": "Kinh Thánh dạy kính trọng cha mẹ và nhớ ơn người đi trước, nhưng sự thờ phượng chỉ thuộc về Đức Chúa Trời. Người tin Chúa có thể tưởng nhớ tổ tiên với lòng biết ơn mà không cầu xin hay thờ lạy người đã qua đời.",
+   "body_vi": [
+    "Kinh Thánh dạy kính trọng cha mẹ và nhớ ơn người đi trước, nhưng sự thờ phượng chỉ thuộc về Đức Chúa Trời. Người tin Chúa có thể tưởng nhớ tổ tiên với lòng biết ơn mà không cầu xin hay thờ lạy người đã qua đời.",
+    "Nền tảng Westminster: Kinh Thánh là thẩm quyền tối hậu cho đức tin và đời sống, nên câu trả lời này bắt đầu từ chính lời Kinh Thánh dưới đây."
+   ],
+   "scripture_refs": [
+    {
+     "ref_vi": "Xuất Ê-díp-tô Ký 20:3",
+     "text_vi": "Trước mặt ta, ngươi chớ có các thần khác."
+    }
+   ],
+   "related_encyclopedia": [
+    "con-nguoi"
+   ],
+   "related_catechism": [
+    46
+   ],
+   "related_books": [],
+   "related_books_resolved": [],
+   "review_status": "ai-unreviewed",
+   "topic": "doi-song"
+  },
+  {
+   "slug": "cau-xin-cac-thanh",
+   "question_vi": "Có nên cầu xin các thánh không?",
+   "answer_short_vi": "Kinh Thánh nói chỉ có một Đấng trung bảo giữa Đức Chúa Trời và loài người là Chúa Giê-xu. Người tìm kiếm có thể đến thẳng với Đức Chúa Trời qua Ngài, không cần qua một trung gian khác.",
+   "body_vi": [
+    "Kinh Thánh nói chỉ có một Đấng trung bảo giữa Đức Chúa Trời và loài người là Chúa Giê-xu. Người tìm kiếm có thể đến thẳng với Đức Chúa Trời qua Ngài, không cần qua một trung gian khác.",
+    "Nền tảng Westminster: Kinh Thánh là thẩm quyền tối hậu cho đức tin và đời sống, nên câu trả lời này bắt đầu từ chính lời Kinh Thánh dưới đây."
+   ],
+   "scripture_refs": [
+    {
+     "ref_vi": "1 Ti-mô-thê 2:5",
+     "text_vi": "Vì chỉ có một Đức Chúa Trời, và chỉ có một Đấng Trung bảo ở giữa Đức Chúa Trời và loài người, tức là Đức Chúa Jêsus Christ, là người;"
+    }
+   ],
+   "related_encyclopedia": [
+    "cau-nguyen"
+   ],
+   "related_catechism": [
+    98
+   ],
+   "related_books": [],
+   "related_books_resolved": [],
+   "review_status": "ai-unreviewed",
+   "topic": "doi-song"
+  },
+  {
+   "slug": "chua-gie-xu-la-ai",
+   "question_vi": "Chúa Giê-xu là ai?",
+   "answer_short_vi": "Chúa Giê-xu không chỉ là một thầy dạy đạo đức; Ngài nói Ngài là đường đi, lẽ thật và sự sống. Vì vậy tìm hiểu Chúa Giê-xu là tìm hiểu chính con đường đến với Đức Chúa Trời.",
+   "body_vi": [
+    "Chúa Giê-xu không chỉ là một thầy dạy đạo đức; Ngài nói Ngài là đường đi, lẽ thật và sự sống. Vì vậy tìm hiểu Chúa Giê-xu là tìm hiểu chính con đường đến với Đức Chúa Trời.",
+    "Nền tảng Westminster: Kinh Thánh là thẩm quyền tối hậu cho đức tin và đời sống, nên câu trả lời này bắt đầu từ chính lời Kinh Thánh dưới đây."
+   ],
+   "scripture_refs": [
+    {
+     "ref_vi": "Giăng 14:6",
+     "text_vi": "Vậy Đức Chúa Jêsus đáp rằng: Ta là đường đi, lẽ thật, và sự sống; chẳng bởi ta thì không ai được đến cùng Cha."
+    }
+   ],
+   "related_encyclopedia": [
+    "chua-gie-xu"
+   ],
+   "related_catechism": [
+    21
+   ],
+   "related_books": [],
+   "related_books_resolved": [],
+   "review_status": "ai-unreviewed",
+   "topic": "chua-gie-xu"
+  },
+  {
+   "slug": "vi-sao-chua-gie-xu-phai-chet",
+   "question_vi": "Vì sao Chúa Giê-xu phải chết?",
+   "answer_short_vi": "Kinh Thánh nói Chúa Giê-xu chết thay cho người có tội khi họ chưa xứng đáng. Thập tự giá cho thấy tình yêu của Đức Chúa Trời không chờ con người tốt lên trước rồi mới cứu.",
+   "body_vi": [
+    "Kinh Thánh nói Chúa Giê-xu chết thay cho người có tội khi họ chưa xứng đáng. Thập tự giá cho thấy tình yêu của Đức Chúa Trời không chờ con người tốt lên trước rồi mới cứu.",
+    "Nền tảng Westminster: Kinh Thánh là thẩm quyền tối hậu cho đức tin và đời sống, nên câu trả lời này bắt đầu từ chính lời Kinh Thánh dưới đây."
+   ],
+   "scripture_refs": [
+    {
+     "ref_vi": "Rô-ma 5:8",
+     "text_vi": "Nhưng Đức Chúa Trời tỏ lòng yêu thương Ngài đối với chúng ta, khi chúng ta còn là người có tội, thì Đấng Christ vì chúng ta chịu chết."
+    }
+   ],
+   "related_encyclopedia": [
+    "chua-gie-xu",
+    "su-cuu-roi"
+   ],
+   "related_catechism": [
+    21
+   ],
+   "related_books": [],
+   "related_books_resolved": [],
+   "review_status": "ai-unreviewed",
+   "topic": "chua-gie-xu"
+  },
+  {
+   "slug": "lam-viec-lanh-co-du-khong",
+   "question_vi": "Làm việc lành có đủ để được cứu không?",
+   "answer_short_vi": "Việc lành là điều tốt và cần thiết trong đời sống, nhưng Kinh Thánh nói sự cứu rỗi không đến từ việc làm để không ai khoe mình. Người được cứu làm việc lành vì đã nhận ân điển, không phải để mua ân điển.",
+   "body_vi": [
+    "Việc lành là điều tốt và cần thiết trong đời sống, nhưng Kinh Thánh nói sự cứu rỗi không đến từ việc làm để không ai khoe mình. Người được cứu làm việc lành vì đã nhận ân điển, không phải để mua ân điển.",
+    "Nền tảng Westminster: Kinh Thánh là thẩm quyền tối hậu cho đức tin và đời sống, nên câu trả lời này bắt đầu từ chính lời Kinh Thánh dưới đây."
+   ],
+   "scripture_refs": [
+    {
+     "ref_vi": "Ê-phê-sô 2:9",
+     "text_vi": "Ấy chẳng phải bởi việc làm đâu, hầu cho không ai khoe mình;"
+    }
+   ],
+   "related_encyclopedia": [
+    "duy-duc-tin",
+    "an-dien"
+   ],
+   "related_catechism": [
+    86
+   ],
+   "related_books": [],
+   "related_books_resolved": [],
+   "review_status": "ai-unreviewed",
+   "topic": "su-cuu-roi"
+  },
+  {
+   "slug": "khi-lo-lang-phai-lam-gi",
+   "question_vi": "Khi lo lắng, tôi phải làm gì?",
+   "answer_short_vi": "Kinh Thánh mời người lo lắng đem mọi điều đến với Đức Chúa Trời bằng lời cầu nguyện và tạ ơn. Bình an bắt đầu khi gánh nặng không còn nằm một mình trên vai mình.",
+   "body_vi": [
+    "Kinh Thánh mời người lo lắng đem mọi điều đến với Đức Chúa Trời bằng lời cầu nguyện và tạ ơn. Bình an bắt đầu khi gánh nặng không còn nằm một mình trên vai mình.",
+    "Nền tảng Westminster: Kinh Thánh là thẩm quyền tối hậu cho đức tin và đời sống, nên câu trả lời này bắt đầu từ chính lời Kinh Thánh dưới đây."
+   ],
+   "scripture_refs": [
+    {
+     "ref_vi": "Phi-líp 4:6",
+     "text_vi": "Chớ lo phiền chi hết, nhưng trong mọi sự hãy dùng lời cầu nguyện, nài xin, và sự tạ ơn mà trình các sự cầu xin của mình cho Đức Chúa Trời."
+    }
+   ],
+   "related_encyclopedia": [
+    "binh-an",
+    "cau-nguyen"
+   ],
+   "related_catechism": [
+    98
+   ],
+   "related_books": [],
+   "related_books_resolved": [],
+   "review_status": "ai-unreviewed",
+   "topic": "doi-song"
+  },
+  {
+   "slug": "sau-khi-chet-se-the-nao",
+   "question_vi": "Sau khi chết sẽ thế nào?",
+   "answer_short_vi": "Kinh Thánh hứa một ngày Đức Chúa Trời lau nước mắt và chấm dứt sự chết, than khóc và đau đớn. Hy vọng Cơ Đốc không phải là quên đi nỗi đau, mà là Đức Chúa Trời sẽ làm mới mọi sự.",
+   "body_vi": [
+    "Kinh Thánh hứa một ngày Đức Chúa Trời lau nước mắt và chấm dứt sự chết, than khóc và đau đớn. Hy vọng Cơ Đốc không phải là quên đi nỗi đau, mà là Đức Chúa Trời sẽ làm mới mọi sự.",
+    "Nền tảng Westminster: Kinh Thánh là thẩm quyền tối hậu cho đức tin và đời sống, nên câu trả lời này bắt đầu từ chính lời Kinh Thánh dưới đây."
+   ],
+   "scripture_refs": [
+    {
+     "ref_vi": "Khải Huyền 21:4",
+     "text_vi": "Ngài sẽ lau ráo hết nước mắt khỏi mắt chúng, sẽ không có sự chết, cũng không có than khóc, kêu ca, hay là đau đớn nữa; vì những sự thứ nhất đã qua rồi."
+    }
+   ],
+   "related_encyclopedia": [
+    "su-song-doi-doi"
+   ],
+   "related_catechism": [
+    37
+   ],
+   "related_books": [],
+   "related_books_resolved": [],
+   "review_status": "ai-unreviewed",
+   "topic": "tan-the"
+  },
+  {
+   "slug": "duc-chua-troi-co-o-xa-khong",
+   "question_vi": "Đức Chúa Trời có ở xa tôi không?",
+   "answer_short_vi": "Kinh Thánh nói Đức Chúa Trời không ở xa mỗi người; Ngài mời con người tìm kiếm Ngài. Người tìm kiếm không cần đi thật xa mới bắt đầu, vì câu hỏi đầu tiên có thể bắt đầu ngay hôm nay.",
+   "body_vi": [
+    "Kinh Thánh nói Đức Chúa Trời không ở xa mỗi người; Ngài mời con người tìm kiếm Ngài. Người tìm kiếm không cần đi thật xa mới bắt đầu, vì câu hỏi đầu tiên có thể bắt đầu ngay hôm nay.",
+    "Nền tảng Westminster: Kinh Thánh là thẩm quyền tối hậu cho đức tin và đời sống, nên câu trả lời này bắt đầu từ chính lời Kinh Thánh dưới đây."
+   ],
+   "scripture_refs": [
+    {
+     "ref_vi": "Công vụ 17:27",
+     "text_vi": "hầu cho tìm kiếm Đức Chúa Trời, và hết sức rờ tìm cho được, dẫu Ngài chẳng ở xa mỗi một người trong chúng ta."
+    }
+   ],
+   "related_encyclopedia": [
+    "cau-nguyen"
+   ],
+   "related_catechism": [
+    98
+   ],
+   "related_books": [],
+   "related_books_resolved": [],
+   "review_status": "ai-unreviewed",
+   "topic": "doi-song"
+  },
+  {
+   "slug": "doi-song-co-y-nghia-gi",
+   "question_vi": "Đời sống có ý nghĩa gì?",
+   "answer_short_vi": "Kinh Thánh thừa nhận con người không thấy hết việc Đức Chúa Trời làm từ đầu đến cuối. Ý nghĩa đời sống không nằm ở việc kiểm soát mọi thứ, mà ở chỗ biết Đấng Tạo Hóa và sống theo mục đích của Ngài.",
+   "body_vi": [
+    "Kinh Thánh thừa nhận con người không thấy hết việc Đức Chúa Trời làm từ đầu đến cuối. Ý nghĩa đời sống không nằm ở việc kiểm soát mọi thứ, mà ở chỗ biết Đấng Tạo Hóa và sống theo mục đích của Ngài.",
+    "Nền tảng Westminster: Kinh Thánh là thẩm quyền tối hậu cho đức tin và đời sống, nên câu trả lời này bắt đầu từ chính lời Kinh Thánh dưới đây."
+   ],
+   "scripture_refs": [
+    {
+     "ref_vi": "Truyền Đạo 3:11",
+     "text_vi": "Phàm vật Đức Chúa Trời đã làm nên đều là tốt lành trong thì nó. Lại, Ngài khiến cho sự đời đời ở nơi lòng loài người; dầu vậy, công việc Đức Chúa Trời làm từ ban đầu đến cuối cùng, người không thế hiểu được."
+    }
+   ],
+   "related_encyclopedia": [
+    "con-nguoi"
+   ],
+   "related_catechism": [
+    1
+   ],
+   "related_books": [],
+   "related_books_resolved": [],
+   "review_status": "ai-unreviewed",
+   "topic": "doi-song"
+  },
+  {
+   "slug": "toi-co-the-duoc-tha-thu-khong",
+   "question_vi": "Tôi có thể được tha thứ không?",
+   "answer_short_vi": "Kinh Thánh hứa người xưng tội mình sẽ được Đức Chúa Trời tha thứ và làm sạch. Tha thứ không dựa vào việc che giấu quá khứ, mà dựa vào sự thành tín và sự công chính của Ngài.",
+   "body_vi": [
+    "Kinh Thánh hứa người xưng tội mình sẽ được Đức Chúa Trời tha thứ và làm sạch. Tha thứ không dựa vào việc che giấu quá khứ, mà dựa vào sự thành tín và sự công chính của Ngài.",
+    "Nền tảng Westminster: Kinh Thánh là thẩm quyền tối hậu cho đức tin và đời sống, nên câu trả lời này bắt đầu từ chính lời Kinh Thánh dưới đây."
+   ],
+   "scripture_refs": [
+    {
+     "ref_vi": "1 Giăng 1:9",
+     "text_vi": "Còn nếu chúng ta xưng tội mình, thì Ngài là thành tín công bình để tha tội cho chúng ta, và làm cho chúng ta sạch mọi điều gian ác."
+    }
+   ],
+   "related_encyclopedia": [
+    "an-nan",
+    "an-dien"
+   ],
+   "related_catechism": [
+    87
+   ],
+   "related_books": [],
+   "related_books_resolved": [],
+   "review_status": "ai-unreviewed",
+   "topic": "su-cuu-roi"
+  },
+  {
+   "slug": "nguoi-moi-tin-bat-dau-the-nao",
+   "question_vi": "Người mới tin chưa có Hội Thánh thì bắt đầu thế nào?",
+   "answer_short_vi": "Người mới tin bắt đầu bằng bốn điều đơn giản: học lời dạy của các sứ đồ trong Kinh Thánh, thông công với anh em trong đức tin, dự lễ bẻ bánh và cầu nguyện. Chưa có Hội Thánh gần nhà thì hãy bắt đầu đọc Kinh Thánh và cầu nguyện mỗi ngày, đồng thời tìm một cộng đồng tin Chúa để được dạy dỗ và khích lệ.",
+   "body_vi": [
+    "Người mới tin bắt đầu bằng bốn điều đơn giản: học lời dạy của các sứ đồ trong Kinh Thánh, thông công với anh em trong đức tin, dự lễ bẻ bánh và cầu nguyện. Chưa có Hội Thánh gần nhà thì hãy bắt đầu đọc Kinh Thánh và cầu nguyện mỗi ngày, đồng thời tìm một cộng đồng tin Chúa để được dạy dỗ và khích lệ.",
+    "Nền tảng Westminster: Kinh Thánh là thẩm quyền tối hậu cho đức tin và đời sống, nên câu trả lời này bắt đầu từ chính lời Kinh Thánh dưới đây."
+   ],
+   "scripture_refs": [
+    {
+     "ref_vi": "Công vụ 2:42",
+     "text_vi": "Vả, những người ấy bền lòng giữ lời dạy của các sứ đồ, sự thông công của anh em, lễ bẻ bánh, và sự cầu nguyện."
+    }
+   ],
+   "related_encyclopedia": [
+    "hoi-thanh",
+    "cau-nguyen"
+   ],
+   "related_catechism": [
+    88
+   ],
+   "related_books": [],
+   "related_books_resolved": [],
+   "review_status": "ai-unreviewed",
+   "topic": "hoi-thanh"
+  },
+  {
+   "slug": "kinh-thanh-co-dang-tin-khong",
+   "question_vi": "Kinh Thánh có đáng tin không?",
+   "answer_short_vi": "Kinh Thánh tự trình bày là luật pháp trọn vẹn của Đức Chúa Trời, có sức bổ linh hồn và làm người đơn sơ nên khôn ngoan. Người tìm kiếm nên đọc trực tiếp, kiểm chứng trong ngữ cảnh, thay vì chỉ nghe người khác nói về Kinh Thánh.",
+   "body_vi": [
+    "Kinh Thánh tự trình bày là luật pháp trọn vẹn của Đức Chúa Trời, có sức bổ linh hồn và làm người đơn sơ nên khôn ngoan. Người tìm kiếm nên đọc trực tiếp, kiểm chứng trong ngữ cảnh, thay vì chỉ nghe người khác nói về Kinh Thánh.",
+    "Nền tảng Westminster: Kinh Thánh là thẩm quyền tối hậu cho đức tin và đời sống, nên câu trả lời này bắt đầu từ chính lời Kinh Thánh dưới đây."
+   ],
+   "scripture_refs": [
+    {
+     "ref_vi": "Thi Thiên 19:7",
+     "text_vi": "Luật pháp của Đức Giê-hô-va là trọn vẹn, bổ linh hồn lại; Sự chứng cớ Đức Giê-hô-va là chắc chắn, làm cho kẻ ngu dại trở nên khôn ngoan."
+    }
+   ],
+   "related_encyclopedia": [
+    "duy-kinh-thanh",
+    "chinh-dien"
+   ],
+   "related_catechism": [
+    2
+   ],
+   "related_books": [],
+   "related_books_resolved": [],
+   "review_status": "ai-unreviewed",
+   "topic": "kinh-thanh"
+  },
+  {
+   "slug": "duc-chua-troi-co-yeu-toi-khong",
+   "question_vi": "Đức Chúa Trời có yêu tôi không?",
+   "answer_short_vi": "Câu trả lời của Phúc Âm là có: Đức Chúa Trời yêu thương thế gian và ban Con một của Ngài. Tình yêu ấy được đo bằng hành động ban cho, không chỉ bằng cảm xúc.",
+   "body_vi": [
+    "Câu trả lời của Phúc Âm là có: Đức Chúa Trời yêu thương thế gian và ban Con một của Ngài. Tình yêu ấy được đo bằng hành động ban cho, không chỉ bằng cảm xúc.",
+    "Nền tảng Westminster: Kinh Thánh là thẩm quyền tối hậu cho đức tin và đời sống, nên câu trả lời này bắt đầu từ chính lời Kinh Thánh dưới đây."
+   ],
+   "scripture_refs": [
+    {
+     "ref_vi": "Giăng 3:16",
+     "text_vi": "Vì Đức Chúa Trời yêu thương thế gian, đến nỗi đã ban Con một của Ngài, hầu cho hễ ai tin Con ấy không bị hư mất mà được sự sống đời đời."
+    }
+   ],
+   "related_encyclopedia": [
+    "duc-chua-troi",
+    "an-dien"
+   ],
+   "related_catechism": [
+    4
+   ],
+   "related_books": [],
+   "related_books_resolved": [],
+   "review_status": "ai-unreviewed",
+   "topic": "duc-chua-troi"
+  },
+  {
+   "slug": "toi-met-moi-chua-co-giup-khong",
+   "question_vi": "Tôi mệt mỏi, Chúa có giúp không?",
+   "answer_short_vi": "Chúa Giê-xu mời người mệt mỏi và gánh nặng đến với Ngài để được yên nghỉ. Lời mời này không dành cho người đã ổn, mà cho người đang kiệt sức.",
+   "body_vi": [
+    "Chúa Giê-xu mời người mệt mỏi và gánh nặng đến với Ngài để được yên nghỉ. Lời mời này không dành cho người đã ổn, mà cho người đang kiệt sức.",
+    "Nền tảng Westminster: Kinh Thánh là thẩm quyền tối hậu cho đức tin và đời sống, nên câu trả lời này bắt đầu từ chính lời Kinh Thánh dưới đây."
+   ],
+   "scripture_refs": [
+    {
+     "ref_vi": "Ma-thi-ơ 11:28",
+     "text_vi": "Hỡi những kẻ mệt mỏi và gánh nặng, hãy đến cùng ta, ta sẽ cho các ngươi được yên nghỉ."
+    }
+   ],
+   "related_encyclopedia": [
+    "binh-an"
+   ],
+   "related_catechism": [
+    1
+   ],
+   "related_books": [],
+   "related_books_resolved": [],
+   "review_status": "ai-unreviewed",
+   "topic": "doi-song"
+  },
+  {
+   "slug": "khong-biet-quyet-dinh-hoi-ai",
+   "question_vi": "Khi không biết quyết định, tôi hỏi ai?",
+   "answer_short_vi": "Kinh Thánh khuyên người thiếu sự khôn ngoan hãy cầu xin Đức Chúa Trời, Đấng ban cho mọi người cách rộng rãi. Quyết định tốt bắt đầu bằng khiêm nhường nhận mình cần sự khôn ngoan từ trên cao.",
+   "body_vi": [
+    "Kinh Thánh khuyên người thiếu sự khôn ngoan hãy cầu xin Đức Chúa Trời, Đấng ban cho mọi người cách rộng rãi. Quyết định tốt bắt đầu bằng khiêm nhường nhận mình cần sự khôn ngoan từ trên cao.",
+    "Nền tảng Westminster: Kinh Thánh là thẩm quyền tối hậu cho đức tin và đời sống, nên câu trả lời này bắt đầu từ chính lời Kinh Thánh dưới đây."
+   ],
+   "scripture_refs": [
+    {
+     "ref_vi": "Gia-cơ 1:5",
+     "text_vi": "Ví bằng trong anh em có kẻ kém khôn ngoan, hãy cầu xin Đức Chúa Trời, là Đấng ban cho mọi người cách rộng rãi, không trách móc ai, thì kẻ ấy sẽ được ban cho."
+    }
+   ],
+   "related_encyclopedia": [
+    "cau-nguyen"
+   ],
+   "related_catechism": [
+    98
+   ],
+   "related_books": [],
+   "related_books_resolved": [],
+   "review_status": "ai-unreviewed",
+   "topic": "doi-song"
+  },
+  {
+   "slug": "doi-song-moi-bat-dau-the-nao",
+   "question_vi": "Đời sống mới bắt đầu thế nào?",
+   "answer_short_vi": "Kinh Thánh nói ai ở trong Đấng Christ là người dựng nên mới; những sự cũ qua đi và mọi sự trở nên mới. Đời sống mới không phải tự sửa mình thành người khác, mà là được Đức Chúa Trời đổi mới từ bên trong.",
+   "body_vi": [
+    "Kinh Thánh nói ai ở trong Đấng Christ là người dựng nên mới; những sự cũ qua đi và mọi sự trở nên mới. Đời sống mới không phải tự sửa mình thành người khác, mà là được Đức Chúa Trời đổi mới từ bên trong.",
+    "Nền tảng Westminster: Kinh Thánh là thẩm quyền tối hậu cho đức tin và đời sống, nên câu trả lời này bắt đầu từ chính lời Kinh Thánh dưới đây."
+   ],
+   "scripture_refs": [
+    {
+     "ref_vi": "2 Cô-rinh-tô 5:17",
+     "text_vi": "Vậy, nếu ai ở trong Đấng Christ, thì nấy là người dựng nên mới; những sự cũ đã qua đi, nầy mọi sự đều trở nên mới."
+    }
+   ],
+   "related_encyclopedia": [
+    "an-nan",
+    "duc-tin"
+   ],
+   "related_catechism": [
+    87
+   ],
+   "related_books": [],
+   "related_books_resolved": [],
+   "review_status": "ai-unreviewed",
+   "topic": "su-cuu-roi"
   }
  ]
 }
