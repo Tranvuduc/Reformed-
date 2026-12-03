@@ -82,7 +82,7 @@ _SRC_BROKEN_DJVU = "arch/faithfulnarrativ00edwa"
 # Phase 1.2: graduated review badges. States: ai-draft (default) / in-review /
 # reviewed. No reviewer is ever invented: "reviewed" requires review_status
 # "reviewed" (or the legacy reviewed=true) in the catalogue entry.
-_RSTATUS = {"ai-draft": "Bản dịch AI, chưa duyệt", "in-review": "Đang được duyệt", "reviewed": "Đã được mục sư duyệt"}
+_RSTATUS = {"ai-draft": "Bản dịch AI, chưa duyệt", "in-review": "Đang được duyệt", "reviewed": "Đã duyệt"}  # Brio 2026-12-04: reviewed = "Đã duyệt" (verifier là thành viên nhóm, không phải mục sư — quyết 7380197974 mở rộng sang ban-dich)
 # Batch C: chunked regen (see regen-runbook.md) sets VI_BOOKS_KEEP_BANDICH=1
 # for chunks after the first, so a resume never wipes already-built pages.
 # Default behaviour (env unset) is unchanged: wipe and rebuild ban-dich/.
@@ -487,7 +487,8 @@ for _b in _idx:
     _rbadge = _RSTATUS.get(_rstat, _RSTATUS["ai-draft"])
     _by = _b.get("by", "AI")
     _orig_book = bool(_b.get("original"))
-    _label = ((f'<p class="dr">Bản nháp do AI ({E(_by)}) hỗ trợ soạn, chưa được mục sư duyệt giáo lý. Nhiều câu Kinh Thánh được dịch lại từ tiếng Anh nên có thể khác chữ bản 1934; trong trình đọc, chạm vào địa chỉ câu để xem đúng bản 1934. Hãy đọc với tinh thần Bê-rê và hỏi mục sư của bạn.</p>' if not _rev else '<p class="dr">Sách đã được mục sư xem lại.</p>') if _orig_book else'<p class="dr">Bản dịch đã được mục sư xem lại. Hãy luôn đối chiếu Kinh Thánh và hỏi mục sư của bạn.</p>' if _rev else
+    _rev_name = _b.get("reviewed") if isinstance(_b.get("reviewed"), str) and _b.get("reviewed").strip() else None  # Brio 2026-12-04: tên người kiểm chứng; không có tên thì không tự điền
+    _label = ((f'<p class="dr">Bản nháp do AI ({E(_by)}) hỗ trợ soạn, chưa được mục sư duyệt giáo lý. Nhiều câu Kinh Thánh được dịch lại từ tiếng Anh nên có thể khác chữ bản 1934; trong trình đọc, chạm vào địa chỉ câu để xem đúng bản 1934. Hãy đọc với tinh thần Bê-rê và hỏi mục sư của bạn.</p>' if not _rev else (f'<p class="dr">Sách đã được kiểm chứng bởi {E(_rev_name)}.</p>' if _rev_name else '<p class="dr">Sách đã được kiểm chứng.</p>')) if _orig_book else(f'<p class="dr">Bản dịch đã được kiểm chứng bởi {E(_rev_name)}. Hãy luôn đối chiếu Kinh Thánh và hỏi mục sư của bạn.</p>' if _rev_name else '<p class="dr">Bản dịch đã được kiểm chứng. Hãy luôn đối chiếu Kinh Thánh và hỏi mục sư của bạn.</p>') if _rev else
               f'<p class="dr">Bản dịch do AI ({E(_by)}) hỗ trợ, chưa được mục sư duyệt giáo lý. Thuật ngữ có thể chưa chính xác; hãy đối chiếu với bản gốc và Kinh Thánh, đồng thời hỏi mục sư của bạn.</p>')
     # Phase 3.4: word count over the rendered text (headings + paragraphs;
     # translator footer + review notes are excluded — they never render).

@@ -68,7 +68,7 @@ def _rv9_status(_b):
     _s = _o9.path.splitext(_o9.path.basename(_b.get("file") or ""))[0]
     return "Đang được duyệt" if _s in _rq9_seen else "Chưa duyệt"
 _rows = "".join(f'<tr><td><a href="/ban-dich/{E(_o9.path.splitext(_o9.path.basename(b["file"]))[0])}.html">{E(b.get("title", ""))}</a></td><td>{E(b.get("author", ""))}</td><td>{_rv9_status(b)}</td></tr>' for b in sorted(_pub9, key=lambda x: (x.get("author", ""), x.get("title", ""))))
-_b3 = _NC + f'<h1>Trạng thái bản dịch</h1><p>Hiện có <b>{len(_pub9)}</b> bản dịch tiếng Việt. Đã được mục sư duyệt: <b>{len(_rv9)}</b>. Chưa duyệt: <b>{len(_pub9) - len(_rv9)}</b>.</p><p>“Chưa duyệt” nghĩa là bản dịch có AI hỗ trợ và chưa có mục sư đọc lại giáo lý. Hãy đối chiếu với Kinh Thánh. Mục sư muốn giúp duyệt: <a href="/cho-muc-su.html">xem hướng dẫn</a>.</p>' \
+_b3 = _NC + f'<h1>Trạng thái bản dịch</h1><p>Hiện có <b>{len(_pub9)}</b> bản dịch tiếng Việt. Đã duyệt: <b>{len(_rv9)}</b>. Chưa duyệt: <b>{len(_pub9) - len(_rv9)}</b>.</p><p>“Chưa duyệt” nghĩa là bản dịch có AI hỗ trợ và chưa có mục sư đọc lại giáo lý. Hãy đối chiếu với Kinh Thánh. Mục sư muốn giúp duyệt: <a href="/cho-muc-su.html">xem hướng dẫn</a>.</p>' \
  f'{_rq9_html}' \
  f'<table class="tb"><tr><th>Sách</th><th>Tác giả</th><th>Trạng thái</th></tr>{_rows}</table>'
 open("trang-thai-ban-dich.html", "w", encoding="utf-8").write(page("Trạng thái duyệt các bản dịch | Reformed Vietnam", "Danh sách các bản dịch tiếng Việt và trạng thái duyệt giáo lý của từng bản.", "trang-thai-ban-dich.html", _b3)); urls.append("trang-thai-ban-dich.html")
