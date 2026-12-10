@@ -96,6 +96,13 @@ FIXES = {
                     "ngươi thẹn mặt, chẳng dám ngước mặt lên Ngài, là Đức "
                     "Chúa Trời tôi; vì gian ác chúng tôi đã thêm nhiều quá "
                     "đầu chúng tôi, và tội chúng tôi cao lớn tận trời.",
+    # 2 Phi-e-rơ 3:5 — digital source reads "quên lửng"; printed 1934 reads
+    # "quên lững". Confirmed against 5 independent 1934 copies
+    # (BibleGaze VI1934, BibleGlot 1934, Say.Church BTT 1926, CDBible,
+    # Bibliq.org) by Ann 2026-12-10; Ken fixed the verse-index the same day.
+    ("2pet", 3, 5): "Chúng nó có ý quên lững đi rằng buổi xưa bởi lời Đức "
+                    "Chúa Trời có các từng trời và trái đất, đất ra từ Nước "
+                    "và làm nên ở giữa nước,",
 }
 
 MARKER = re.compile(r"^\(\d{1,3}[-:]\d{1,3}\)\s*")
