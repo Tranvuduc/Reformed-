@@ -109,12 +109,7 @@
     },
     {
       "source": "/authors",
-      "destination": "/tac-gia.html",
-      "permanent": true
-    },
-    {
-      "source": "/tac-gia",
-      "destination": "/tac-gia.html",
+      "destination": "/tac-gia",
       "permanent": true
     },
     {
