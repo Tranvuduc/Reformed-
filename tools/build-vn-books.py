@@ -12,7 +12,7 @@ Then run tools/build-pages.py so tieng-viet.html and sitemap.xml pick the books 
 To add a book: drop the EPUB in sach/<slug>.epub and add one entry to BOOKS.
 
 2026-11-05 (Batch D, site design-consistency fix): doc/ pages now use the shared
-site chrome -- /s.css?v=20261126, the canonical 7-link nav.top + #th theme toggle,
+site chrome -- /s.css?v=20261212, the canonical 7-link nav.top + #th theme toggle,
 the unified header.site/footer.site shell from hub.html (roadmap items 1+2,
 2026-11-26; frozen SHELL_HEADER/SHELL_FOOTER constants, kept in sync via
 scripts/check_shell_sync.py) and the rv.ptheme theme bootstrap (previously a
@@ -254,7 +254,7 @@ def main():
         page = f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(vi_d)}"><link rel="canonical" href="{url}">
 <meta property="og:type" content="book"><meta property="og:title" content="{E(vi_t)} – {E(author)}"><meta property="og:description" content="{E(vi_d)}"><meta property="og:url" content="{url}"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">{FONT}{THEME_BOOT}<style>{CSS}</style><link rel="stylesheet" href="/s.css?v=20261126"><script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head><body>{SHELL_HEADER}<main id="top">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">{FONT}{THEME_BOOT}<style>{CSS}</style><link rel="stylesheet" href="/s.css?v=20261212"><script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head><body>{SHELL_HEADER}<main id="top">
 <h1>{E(vi_t)}</h1><p class="m">{E(author)} · {year} · Nguyên tác: <i>{E(en_t)}</i></p>
 <div class="acts"><a class="btn" href="/sach/{slug}.epub" download>⬇ Tải EPUB</a><a class="btn s" href="/reader.html?id=vn/{slug}&amp;pid=rv-{slug}">Mở trong trình đọc</a></div>
 <p class="warn">Bản dịch tiếng Việt của Reformed Vietnam từ nguyên tác thuộc phạm vi công cộng. Đây là bản dịch sơ thảo, chưa được hiệu đính. Thấy lỗi? <a href="{mail}">Góp ý bản dịch</a>.</p>
