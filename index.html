@@ -118,7 +118,7 @@
       a { color: var(--burgundy); }
       section { scroll-margin-top: 84px; }
       .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
-      h1, h2, h3 { font-family: "Playfair Display", "Noto Serif", serif; line-height: 1.2; margin: 0; }
+      h1, h2, h3 { font-family: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: -0.01em; line-height: 1.2; margin: 0; }
       .serif { font-family: "Noto Serif", serif; }
 
       /* ---------- header ---------- */
@@ -571,13 +571,10 @@
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
           </button>
           <nav class="main" id="mainNav">
-            <a href="#thu-vien">Thư Viện<span class="gloss">Kho sách để đọc</span></a>
-            <a href="#giao-ly">Giáo Lý<span class="gloss">Câu hỏi đáp ngắn về đức tin</span></a>
-            <a href="#bach-khoa">Bách Khoa<span class="gloss">Giải nghĩa các từ thần học</span></a>
-            <a href="#hoi-dap">Hỏi Đáp<span class="gloss">Giải đáp thắc mắc thường gặp</span></a>
-            <a href="#hoc-vien">Học Viện<span class="gloss">Khóa học theo từng bước</span></a>
-            <a href="/bai-giang/">Bài Giảng<span class="gloss">Nghe giảng theo đoạn Kinh Thánh</span></a>
-            <a href="/thanh-ca/">Thánh Ca<span class="gloss">Bài hát thờ phượng</span></a>
+            <a href="#thu-vien">Thư Viện</a>
+            <a href="/kinh-thanh/">Kinh Thánh</a>
+            <a href="#tinh-nguyen">Tĩnh Nguyện</a>
+            <a href="/hoi-dap/">Hỏi Đáp</a>
           </nav>
           <button class="theme-btn" id="themeBtn" type="button" title="Sáng/Tối" aria-label="Chế độ sáng tối">◐</button>
           <a class="nav-cta" href="#tinh-nguyen">Tĩnh Nguyện Hôm Nay</a>
@@ -590,39 +587,20 @@
       <div class="hero">
         <div class="wrap">
           <div class="hero-inner">
-            <div class="verse-line">II Phi-e-rơ 3:18</div>
+            <div class="verse-line">Chủ đề từ II Phi-e-rơ 3:18</div>
             <h1>Lớn lên trong <em>ân điển</em> và sự hiểu biết Chúa</h1>
-            <p class="lead">Thư viện sách Cải Chánh tiếng Việt — miễn phí.</p>
+            <p class="lead">Sách Cơ Đốc tiếng Việt, đọc miễn phí — cho người mới tìm hiểu đến mục sư.</p>
             <form class="search-box" id="searchForm" role="search" action="/tim-kiem/" method="get">
-              <input id="searchInput" name="q" type="search" placeholder="Tìm sách, thuật ngữ, câu hỏi… (gõ không dấu cũng được)" aria-label="Tìm kiếm" autocomplete="off" />
+              <input id="searchInput" name="q" type="search" placeholder="Tìm sách, chủ đề, hoặc đoạn Kinh Thánh: Rô-ma 8 (gõ không dấu cũng được)" aria-label="Tìm kiếm" autocomplete="off" />
               <button type="submit">
                 <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg>
                 <span>Tìm</span>
               </button>
             </form>
             <div class="search-results" id="searchResults" aria-live="polite"></div>
-            <p style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn solid" href="/kinh-thanh/">Đọc Kinh Thánh 1934</a> <a class="btn" style="color:#f5ecd9;border-color:rgba(245,236,217,.55)" href="/sach-noi.html">Nghe Sách Nói</a></p>
-            <div class="quick-links">
-              <span>Thử tìm:</span>
-              <button type="button" data-q="tiền định">tiền định</button>
-              <button type="button" data-q="Spurgeon">Spurgeon</button>
-              <button type="button" data-q="xưng công chính">xưng công chính</button>
-              <button type="button" data-q="cầu nguyện">cầu nguyện</button>
+            <p style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn solid" href="/kinh-thanh/">Đọc Kinh Thánh 1934</a> <a class="btn" style="color:#f5ecd9;border-color:rgba(245,236,217,.55)" href="#tinh-nguyen">Tĩnh nguyện hôm nay</a></p>
+            <p class="hero-stats" style="margin-top:14px;color:#f5ecd9;font-size:15px"><span data-rv-count>3.623</span> cuốn · <span data-rv-reviewed>36</span> đã duyệt · miễn phí</p>
             </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- STATS -->
-      <div class="stats">
-        <div class="wrap">
-          <div class="stats-row">
-            <div class="stat"><div class="num">3.623</div><div class="lbl">đầu sách tiếng Việt trong thư viện</div></div>
-            <div class="stat"><div class="num">10.000+</div><div class="lbl">cuốn sách gốc tiếng Anh miễn phí</div></div>
-            <div class="stat"><div class="num">107</div><div class="lbl">câu Tín Lý Yếu Lược Westminster</div></div>
-            <div class="stat"><div class="num">366</div><div class="lbl">bài tĩnh nguyện Spurgeon mỗi ngày</div></div>
-            <div class="stat"><div class="num">66</div><div class="lbl">sách Kinh Thánh 1934 trọn bộ</div></div>
-          </div>
         </div>
       </div>
 
@@ -656,77 +634,44 @@
           <div class="section-head">
             <div class="rule"></div>
             <h2>Bắt đầu từ đâu?</h2>
-            <p>Ba lối vào tùy theo chỗ bạn đang đứng trong hành trình đức tin.</p>
+            
           </div>
           <div class="paths">
             <a class="path-card" href="#tin-chua">
               <div class="step">Lối 1 · Nền tảng</div>
               <h3>Mới tin Chúa</h3>
-              <p>“Tin Chúa là gì?” bằng lời lẽ đời thường, rồi đến Tín Lý Yếu Lược Westminster và tĩnh nguyện mỗi sáng.</p>
+              <p>“Tin Chúa là gì?” bằng lời lẽ đời thường.</p>
               <span class="go">Tin Chúa là gì? Bắt đầu tại đây →</span>
             </a>
             <a class="path-card" href="#thu-vien">
               <div class="step">Lối 2 · Đào sâu</div>
               <h3>Đang lớn lên</h3>
-              <p>Đọc Bunyan, Calvin, Owen, Spurgeon; tra cứu Bách Khoa và hỏi ở mục Hỏi Đáp.</p>
+              <p>Đọc Bunyan, Calvin, Owen, Spurgeon.</p>
               <span class="go">Vào thư viện sách →</span>
             </a>
-            <a class="path-card" href="#hoc-vien">
+            <a class="path-card" href="/hoc-vien/">
               <div class="step">Lối 3 · Trang bị</div>
               <h3>Mục sư &amp; người dạy</h3>
-              <p>Học theo lộ trình Học Viện, tìm bài giảng theo phân đoạn Kinh Thánh.</p>
+              <p>Lộ trình Học Viện, bài giảng theo phân đoạn.</p>
               <span class="go">Xem lộ trình học →</span>
             </a>
           </div>
         </div>
       </section>
 
-      <nav class="jumpbar" aria-label="Đi nhanh tới chuyên mục">
-        <div class="wrap">
-          <span class="jump-lbl">Đi nhanh tới</span>
-          <a href="#tinh-nguyen">Tĩnh Nguyện</a>
-          <a href="#thu-vien">Thư Viện</a>
-          <a href="/kinh-thanh/">Kinh Thánh</a>
-          <a href="#giao-ly">Giáo Lý</a>
-          <a href="#bach-khoa">Bách Khoa</a>
-          <a href="#hoi-dap">Hỏi Đáp</a>
-          <a href="#hoc-vien">Học Viện</a>
-          <a href="/bai-giang/">Bài Giảng</a>
-          <a href="/thanh-ca/">Thánh Ca</a>
-          <a href="#sach-noi">Sách Nói</a>
-          <a href="#youtube">YouTube</a>
-          <a href="/danh-ba/">Danh Bạ Hội Thánh</a>
-          <a href="/lien-ket.html">Liên Kết</a>
-        </div>
-      </nav>
+      
 
       <section class="section" id="tin-chua">
         <div class="wrap">
           <div class="section-head">
             <div class="rule"></div>
             <h2>Tin Chúa là gì?</h2>
-            <p>Mới nghe về Chúa, hoặc vừa quyết định tin Ngài? Hãy bắt đầu ở đây, bằng những lời đơn giản nhất.</p>
           </div>
-          <details class="more">
-            <summary>Đọc giải thích ngắn gọn — tin Chúa là gì?</summary>
-          <div class="intro-grid">
-            <div class="intro-card">
-              <h3>Nói một cách đơn giản</h3>
-              <p>Tin Chúa là tin rằng Đức Chúa Trời đã tạo dựng và yêu thương bạn. Ngài sai Con Ngài là Chúa Giê-xu đến thế gian: Ngài sống đời trọn vẹn, chịu chết trên thập tự giá thay cho tội lỗi của con người, và sống lại sau ba ngày.</p>
-              <p>Tin không phải là “làm việc lành để lên thiên đàng”, mà là nhận biết mình có tội, quay lưng khỏi tội, và đặt trọn lòng tin nơi Chúa Giê-xu để được tha thứ.</p>
-              <p>Bạn không cần “tốt hơn trước rồi mới đến với Chúa” — cứ đến như bạn đang là, Ngài sẽ đổi mới bạn dần dần.</p>
-            </div>
-            <div class="intro-card">
-              <h3>Bạn có thể bắt đầu ngay hôm nay</h3>
-              <p><strong>1. Nói chuyện với Chúa (cầu nguyện).</strong> Không cần lời lẽ hoa mỹ — cứ thưa thật lòng:</p>
-              <p class="prayer">“Lạy Chúa Giê-xu, con biết con là người có tội và cần được Ngài tha thứ. Con tin Ngài đã chết thay cho con và đã sống lại. Xin Ngài tha tội cho con, bước vào đời sống con và dẫn dắt con từ hôm nay. A-men.”</p>
-              <p><strong>2. Đọc Kinh Thánh mỗi ngày.</strong> Bắt đầu với sách Phúc Âm Giăng, mỗi ngày một đoạn ngắn.</p>
-              <p><strong>3. Tìm một Hội Thánh gần nhà</strong> và cho họ biết bạn mới tin Chúa — bạn không cần đi con đường này một mình.</p>
-              <p style="margin-top:16px"><a class="btn solid" href="#giao-ly">Bước tiếp theo: học những câu hỏi – đáp ngắn về đức tin →</a></p>
-            </div>
+          <div style="max-width:680px;margin:0 auto">
+            <p>Tin Chúa là tin rằng Đức Chúa Trời yêu thương bạn và đã sai Con Ngài là Chúa Giê-xu đến thế gian: Ngài chịu chết trên thập tự giá thay cho tội lỗi của con người, và sống lại sau ba ngày. Tin không phải là làm việc lành để được lên thiên đàng, mà là nhận biết mình có tội, quay lưng khỏi tội, và đặt trọn lòng tin nơi Chúa Giê-xu để được tha thứ. Bạn không cần tốt hơn trước rồi mới đến với Chúa — cứ đến như bạn đang là.</p>
+            <blockquote style="margin:18px 0;font-family:'Noto Serif',serif;font-size:18px;line-height:1.65;color:var(--burgundy)">“Vì Đức Chúa Trời yêu thương thế gian, đến nỗi đã ban Con một của Ngài, hầu cho hễ ai tin Con ấy không bị hư mất mà được sự sống đời đời.”<div style="font-family:'Be Vietnam Pro',sans-serif;font-size:13.5px;margin-top:8px"><a href="/kinh-thanh/joh/3.html#v16">Giăng 3:16 — Kinh Thánh 1934 →</a></div></blockquote>
+            <p><a class="btn solid" href="/giao-ly/">Bước tiếp theo: 107 câu hỏi – đáp ngắn về đức tin →</a></p>
           </div>
-          <blockquote style="max-width:680px;margin:24px auto 0;text-align:center;font-family:'Noto Serif',serif;font-size:19px;line-height:1.65;color:var(--burgundy)">“Vì Đức Chúa Trời yêu thương thế gian, đến nỗi đã ban Con một của Ngài, hầu cho hễ ai tin Con ấy không bị hư mất mà được sự sống đời đời.”<div style="font-family:'Be Vietnam Pro',sans-serif;font-size:13.5px;margin-top:8px"><a href="/kinh-thanh/joh/3.html#v16">Giăng 3:16 — đọc trong Kinh Thánh 1934 →</a></div></blockquote>
-          </details>
         </div>
       </section>
 
@@ -739,9 +684,9 @@
               <div class="dev-date" id="devDate">Tĩnh nguyện mỗi ngày · “Sổ Séc Của Đức Tin” (1888)<span class="ai-label">Bản dịch AI, chưa duyệt</span></div>
               <blockquote class="dev-verse" id="devVerse">“Giê-hô-va Đức Chúa Trời ngươi sẽ lần lần đuổi các dân tộc nầy khỏi trước mặt ngươi;”</blockquote>
               <div class="dev-ref" id="devRef">Phục Truyền Luật Lệ Ký 7:22</div>
-              <p id="devP1">Chúng ta không nên trông đợi thắng trận cho Chúa Giê-xu bằng một đòn duy nhất. Những nguyên tắc và tập quán xấu chết khó. Ở một số nơi phải mất nhiều năm lao nhọc để đuổi đi dù chỉ một trong nhiều thói xấu làm ô uế dân cư. Chúng ta phải tiếp tục chiến tranh hết sức mình, ngay cả khi được ưu đãi với ít thành công rõ rệt.</p>
-              <p id="devP2">Công việc của chúng ta trong thế gian này là chinh phục nó cho Chúa Giê-xu. Chúng ta không được thỏa hiệp, nhưng phải diệt trừ điều ác. Chúng ta không được tìm sự được lòng người, nhưng phải tiến hành chiến tranh không ngừng với sự gian ác. Vô thần, giáo hoàng chế, rượu chè, ô uế, áp bức, thế tục, tà giáo; tất cả những điều này đều phải bị \"đuổi đi\".</p>
-              <p style="margin-top:auto"><a class="btn solid" id="devTodayLink" href="/suy-ngam/">Đọc bài hôm nay →</a> <a class="btn" href="/suy-ngam/">Tất cả 366 bài</a> <a class="btn" href="/kinh-thanh/">Đọc Kinh Thánh 1934</a></p>
+              <p id="devP1">Chúng ta không nên trông đợi thắng trận cho Chúa Giê-xu bằng một đòn duy nhất. Những nguyên tắc và tập quán xấu chết khó.</p>
+              
+              <p style="margin-top:auto"><a class="btn solid" id="devTodayLink" href="/suy-ngam/">Đọc bài hôm nay →</a> <a class="btn" href="/suy-ngam/">Tất cả 366 bài</a></p>
             </div>
           </div>
         </div>
@@ -768,7 +713,7 @@
                 <h3>Hành Trình Của Người Lữ Hành</h3>
                 <p>Toàn văn ấn bản 1681 — hành trình của người lữ hành Cơ Đốc đến Thành Thiên Quốc.</p>
                 <div class="book-actions"><a class="btn solid" href="/ban-dich/840-hanh-trinh-nguoi-hanh-huong.html">Đọc trong thư viện</a></div>
-                <p style="margin-top:8px"><a href="/ban-dich/001-pilgrims-progress-bunyan.html">Bản tóm tắt chapbook 1769 (10 phút)</a></p>
+                
               </div>
             </article>
 
@@ -800,7 +745,7 @@
                 <span class="ai-label">Bản dịch AI, chưa duyệt</span>
                 <h3>Sổ Séc Của Đức Tin</h3>
                 <p>366 bài tĩnh nguyện — mỗi ngày một lời hứa trong Kinh Thánh.</p>
-                <div class="book-actions"><a class="btn solid" href="#tinh-nguyen">Đọc bài hôm nay</a><a class="btn" href="/ban-dich/spurgeon-checkbook.html">Đọc trong thư viện</a></div>
+                <div class="book-actions"><a class="btn solid" href="/ban-dich/spurgeon-checkbook.html">Đọc trong thư viện</a></div>
               </div>
             </article>
 
@@ -820,356 +765,44 @@
               </div>
             </article>
 
-            <article class="book" data-book="tinh-cam-ton-giao">
-              <div class="cover c-plum">
-                <span class="motif"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 21c-4 0-7-2.8-7-6.5C5 10 9 6.5 12 3c3 3.5 7 7 7 11.5C19 18.2 16 21 12 21z"/><path d="M12 21c-1.8 0-3-1.3-3-3 0-2 1.6-3.4 3-5 1.4 1.6 3 3 3 5 0 1.7-1.2 3-3 3z"/></svg></span>
-                <div class="ct">Tình Cảm Tôn Giáo</div>
-                <div class="ca">Jonathan Edwards</div>
-                <div class="ci">Thư Viện Cải Chánh</div>
-              </div>
-              <div class="book-info">
-                <div class="author">Jonathan Edwards · 1746</div>
-                <span class="ai-label">Bản dịch AI, chưa duyệt</span>
-                <h3>Tình Cảm Tôn Giáo</h3>
-                <p>Phân biệt đức tin thật với cảm xúc tôn giáo bề ngoài.</p>
-                <div class="book-actions"><a class="btn solid" href="/ban-dich/edwards-affections.html">Đọc trong thư viện</a></div>
-              </div>
-            </article>
+            
 
-            <article class="book" data-book="toi-loi-cu-ngu">
-              <div class="cover c-teal">
-                <span class="motif"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.2 8.4-7 10-3.8-1.6-7-5-7-10V6z"/><path d="M12 8v6"/><path d="M9 11h6"/></svg></span>
-                <div class="ct">Tội Lỗi Cư Ngụ Trong Tín Hữu</div>
-                <div class="ca">John Owen</div>
-                <div class="ci">Thư Viện Cải Chánh</div>
-              </div>
-              <div class="book-info">
-                <div class="author">John Owen · 1668</div>
-                <span class="ai-label">Bản dịch AI, chưa duyệt</span>
-                <h3>Tội Lỗi Cư Ngụ Trong Tín Hữu</h3>
-                <p>Luận giải Rô-ma 7: cách chống trả tội lỗi còn lại trong tín hữu.</p>
-                <div class="book-actions"><a class="btn solid" href="/ban-dich/owen-indwellingsin.html">Đọc trong thư viện</a></div>
-              </div>
-            </article>
+            
           </div>
         </div>
-          <div style="text-align:center;margin-top:28px"><a class="btn solid" href="/thu-vien.html?all=1" style="font-size:15px;padding:12px 24px">Xem toàn bộ thư viện — 3.623 sách →</a></div>
-      </section>
-
+          <div style="text-align:center;margin-top:28px"><a class="btn solid" href="/thu-vien.html?all=1" style="font-size:15px;padding:12px 24px">Xem toàn bộ thư viện — <span data-rv-count>3.623</span> sách →</a></div>
       <!-- RV-RECENT-START -->
       <style>.rv-recent{list-style:none;margin:18px 0 0;padding:0;border-top:1px solid var(--line)}.rv-recent li{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;padding:10px 2px;border-bottom:1px solid var(--line)}.rv-recent li a{font-weight:600;text-decoration:none;display:block;flex:1 1 100%;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rv-recent li a:hover{text-decoration:underline}.rv-recent .rv-ra{color:var(--muted);font-size:.88rem}.rv-recent .rv-rd{margin-left:auto;color:var(--muted);font-size:.85rem;white-space:nowrap}</style>
-      <section class="section" id="moi-them">
-        <div class="wrap">
-          <div class="section-head">
-            <div class="rule"></div>
-            <h2>Sách mới thêm</h2>
-            <p>Những bản dịch mới nhất vừa vào thư viện — mới nhất ở trên cùng.</p>
-          </div>
-          <ul class="rv-recent">
-            <li><a href="/ban-dich/burroughs-evil-of-evils-ch10-sin-striking-against-god.html">Sự Ác Của Các Sự Ác — Chương X: Tội Lỗi Là Sự Đánh Vào Đức Chúa Trời</a><span class="rv-ra">Jeremiah Burroughs</span><span class="rv-rd">thêm ngày 15/11/2026</span></li>
-            <li><a href="/ban-dich/burroughs-evil-of-evils-ch09-how-sin-resists-god.html">Sự Ác Của Các Sự Ác — Chương IX: Tội Lỗi Chống Cự Đức Chúa Trời Như Thế Nào</a><span class="rv-ra">Jeremiah Burroughs</span><span class="rv-rd">thêm ngày 15/11/2026</span></li>
-            <li><a href="/ban-dich/burroughs-evil-of-evils-ch08-workings-of-sin-against-god.html">Sự Ác Của Các Sự Ác — Chương VIII: Sự Vận Hành Của Tội Lỗi Luôn Chống Lại Đức Chúa Trời</a><span class="rv-ra">Jeremiah Burroughs</span><span class="rv-rd">thêm ngày 15/11/2026</span></li>
-            <li><a href="/ban-dich/burroughs-evil-of-evils-ch07-sin-opposite-god-five-things.html">Sự Ác Của Các Sự Ác — Chương VII: Tội Lỗi Tự Nó Đối Nghịch Với Đức Chúa Trời</a><span class="rv-ra">Jeremiah Burroughs</span><span class="rv-rd">thêm ngày 15/11/2026</span></li>
-            <li><a href="/ban-dich/burroughs-evil-of-evils-ch06-sin-opposite-god-four-heads.html">Sự Ác Của Các Sự Ác — Chương VI: Tội Lỗi Đối Nghịch Với Đức Chúa Trời, Đấng Thiện Tối Cao</a><span class="rv-ra">Jeremiah Burroughs</span><span class="rv-rd">thêm ngày 15/11/2026</span></li>
-                      </ul>
-          <div style="text-align:center;margin-top:20px"><a class="btn solid" href="/ban-dich/">Xem tất cả bản dịch →</a></div>
+      <div class="wrap" style="max-width:820px">
+          <h3 style="margin:34px 0 4px">Sách mới thêm</h3>
+          <ul class="rv-recent" id="rvRecent">
+            <li><a href="/ban-dich/owen-1721-posthumous-vii-the-heart-inditing-a-good-matter.html">Lòng Đầy Tràn Những Lời Tốt</a><span class="rv-ra">John Owen</span><span class="rv-rd">Đã duyệt · Ben</span></li>
+            <li><a href="/ban-dich/owen-1721-posthumous-vi-the-espousals-of-christ-and-his-church.html">Sự Hôn Ước Giữa Chúa Giê-xu Christ Và Hội Thánh</a><span class="rv-ra">John Owen</span><span class="rv-rd">Đã duyệt · Cass</span></li>
+          </ul>
+          <p style="margin-top:14px"><a href="/ban-dich/">Xem tất cả bản dịch →</a></p>
         </div>
       </section>
       <!-- RV-RECENT-END -->
-      <section class="section" id="giao-ly">
-        <div class="wrap">
-          <div class="duo" style="grid-template-columns:1fr;max-width:680px;margin:0 auto">
-            <div class="panel">
-              <div class="kicker">Giáo Lý Hỏi Đáp · Westminster</div>
-              <h3>Tín Lý Yếu Lược<span class="gloss">Bản tóm tắt đức tin bằng 107 câu hỏi – đáp ngắn gọn</span></h3>
-              <div><span class="ai-label">Bản dịch AI, chưa duyệt</span></div>
-              <div class="cat-q" id="catQ"></div>
-              <p class="cat-a" id="catA"></p>
-              <div class="cat-refs" id="catRefs"></div>
-              <div class="cat-nav">
-                <button id="catPrev" type="button">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
-                  Câu trước
-                </button>
-                <button id="catNext" type="button">
-                  Câu sau
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-                </button>
-                <span class="pos" id="catPos"></span>
-              </div>
-            </div>
-          </div>
-        </div>
-      <p style="text-align:center;color:var(--ink-soft);font-size:14.5px;margin:14px 0 0">107 câu hỏi · 296 câu Kinh Thánh minh chứng · có trắc nghiệm</p>
-      <p style="text-align:center;margin:20px 0 4px"><a class="btn solid" href="/giao-ly/">Học trọn 107 câu hỏi đáp →</a> <a class="btn" href="/giao-ly/trac-nghiem.html">Trắc nghiệm</a></p>
-      </section>
-
-      <section class="section" id="bach-khoa">
+      <section class="section" id="kham-pha">
         <div class="wrap">
           <div class="section-head">
             <div class="rule"></div>
-            <h2>Bách Khoa Thần Học</h2>
-            <p class="gloss" style="font-size:14.5px; margin-top:6px">Từ điển tra cứu: gặp từ khó như “tiền định” hay “giao ước”, vào đây đọc giải nghĩa.</p>
-            <p><span class="ai-label">Nội dung AI soạn, chưa duyệt</span></p>
-            <p>Mỗi thuật ngữ: định nghĩa, căn cứ Kinh Thánh, sách liên quan. Chọn một thuật ngữ để xem thử.</p>
+            <h2>Khám phá thêm</h2>
           </div>
-          <div class="terms-layout">
-            <div class="term-list" id="termList" role="tablist" aria-label="Thuật ngữ thần học"></div>
-            <div class="term-panel">
-              <div class="en" id="termEn"></div>
-              <h3 id="termName"></h3>
-              <p id="termDef"></p>
-              <p id="termVerse" style="font-weight:600; color: var(--burgundy);"></p>
-              <div class="term-related">Thuật ngữ liên quan: <span id="termRelated"></span></div>
-            </div>
-          </div>
-        </div>
-      <p style="text-align:center;margin:18px 0 0"><span style="color:var(--ink-soft);font-size:14.5px;margin-right:6px">Thuật ngữ cốt lõi:</span><a class="btn" href="/bach-khoa/an-dien.html">Ân Điển</a> <a class="btn" href="/bach-khoa/duc-tin.html">Đức Tin</a> <a class="btn" href="/bach-khoa/xung-cong-chinh.html">Sự Xưng Công Chính</a> <a class="btn" href="/bach-khoa/su-chuoc-toi.html">Sự Chuộc Tội</a> <a class="btn" href="/bach-khoa/su-nen-thanh.html">Sự Nên Thánh</a> <a class="btn" href="/bach-khoa/dang-christ.html">Đấng Christ</a></p>
-      <p style="text-align:center;margin:20px 0 4px"><a class="btn solid" href="/bach-khoa/">Tra cứu trọn 201 thuật ngữ →</a></p>
-      </section>
-
-      <section class="section" id="hoi-dap">
-        <div class="wrap">
-          <div class="section-head">
-            <div class="rule"></div>
-            <h2>Hỏi Đáp Cải Chánh</h2>
-            <p>Bấm vào câu hỏi để đọc giải đáp.</p>
-            <p><span class="ai-label">Nội dung AI soạn, chưa duyệt</span></p>
-          </div>
-          <div class="qa" id="qaList">
-            <div class="qa-item">
-              <button class="qa-q" type="button">“Tiền định” là gì — và có phải là số phận mù quáng không?
-                <span class="chev"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-              </button>
-              <div class="qa-a">
-                <p>Không. Tiền định là giáo lý dạy rằng từ đời đời, Đức Chúa Trời đã định trước — theo ý muốn khôn ngoan và thánh khiết của Ngài — những ai sẽ nhận sự cứu rỗi, và mọi điều xảy ra đều nằm trong chương trình quan phòng của Ngài.</p>
-                <div class="src"><a href="/hoi-dap/tien-dinh-co-phai-so-phan-mu-quang-khong.html">Đọc bài giải đáp đầy đủ →</a></div>
-              </div>
-            </div>
-            <div class="qa-item">
-              <button class="qa-q" type="button">Nếu Đức Chúa Trời đã định mọi sự, tại sao còn phải cầu nguyện?
-                <span class="chev"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-              </button>
-              <div class="qa-a">
-                <p>Vì Đức Chúa Trời không chỉ định trước kết quả, mà Ngài còn định trước cả phương tiện để đạt đến kết quả ấy — và cầu nguyện là một trong những phương tiện Ngài đã định.</p>
-                <div class="src"><a href="/hoi-dap/neu-duc-chua-troi-da-dinh-moi-su-tai-sao-con-phai-cau-nguyen.html">Đọc bài giải đáp đầy đủ →</a></div>
-              </div>
-            </div>
-            <div class="qa-item">
-              <button class="qa-q" type="button">Sự xưng công chính khác sự nên thánh ở chỗ nào?
-                <span class="chev"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-              </button>
-              <div class="qa-a">
-                <p>Sự xưng công chính là hành động một lần của Đức Chúa Trời, khi Ngài kể tội nhân tin Chúa Giê-xu là công chính vì cớ sự công chính của Đấng Christ — địa vị của chúng ta trước mặt Ngài thay đổi ngay lập tức và trọn vẹn.</p>
-                <div class="src"><a href="/hoi-dap/xung-cong-chinh-khac-nen-thanh-o-cho-nao.html">Đọc bài giải đáp đầy đủ →</a></div>
-              </div>
-            </div>
-            <div class="qa-item">
-              <button class="qa-q" type="button">Người mới tin Chúa nên bắt đầu đọc gì trước?
-                <span class="chev"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-              </button>
-              <div class="qa-a">
-                <p>Hãy bắt đầu với Phúc Âm Giăng, vì sách này được viết để người đọc tin rằng Chúa Giê-xu là Đấng Christ, Con Đức Chúa Trời, và nhờ tin mà được sự sống.</p>
-                <div class="src"><a href="/hoi-dap/nguoi-moi-tin-chua-nen-bat-dau-doc-gi-truoc.html">Đọc bài giải đáp đầy đủ →</a></div>
-              </div>
-            </div>
-            <div class="qa-item">
-              <button class="qa-q" type="button">“Cải Chánh” (Reformed) nghĩa là gì?
-                <span class="chev"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
-              </button>
-              <div class="qa-a">
-                <p>“Cải Chánh” chỉ về phong trào thế kỷ 16, khi Hội Thánh quay trở lại với Phúc Âm của Kinh Thánh: chỉ Kinh Thánh là thẩm quyền tối cao, chỉ bởi ân điển, chỉ bởi đức tin, chỉ qua Đấng Christ, và mọi sự vì vinh hiển duy Đức Chúa Trời.</p>
-                <div class="src"><a href="/hoi-dap/cai-chanh-reformed-nghia-la-gi.html">Đọc bài giải đáp đầy đủ →</a></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      <p style="text-align:center;margin:20px 0 4px"><a class="btn solid" href="/hoi-dap/">Đọc các câu hỏi thường gặp →</a></p>
-      </section>
-
-      <section class="section" id="hoc-vien">
-        <div class="wrap">
-          <div class="section-head">
-            <div class="rule"></div>
-            <h2>Học Viện Cải Chánh</h2>
-            <p>Ba chứng chỉ Thirdmill — 14 khóa, 122 bài học, tài liệu đồng hành tiếng Việt đang được bổ sung dần.</p>
-          </div>
-          <div class="academy">
-            <figure><img loading="lazy" decoding="async" src="img/hub-academy.webp" alt="Tranh minh họa phòng học thần học với bàn gỗ, sách cổ và đèn đồng" loading="lazy" /></figure>
-            <div>
-              <div class="course">
-                <div class="course-head">
-                  <h3><a href="/hoc-vien/#chung-chi-nen-tang">Chứng Chỉ Nền Tảng</a></h3>
-                  <span class="lvl">Thirdmill · Chứng chỉ 1</span>
-                </div>
-                <p>Bốn khóa nhập môn: Ngũ Kinh, Phúc Âm và Công Vụ. 36 bài học.</p>
-              </div>
-              <div class="course">
-                <div class="course-head">
-                  <h3><a href="/hoc-vien/#chung-chi-kinh-thanh">Chứng Chỉ Nghiên Cứu Kinh Thánh</a></h3>
-                  <span class="lvl">Thirdmill · Chứng chỉ 2</span>
-                </div>
-                <p>Năm khóa đào sâu Kinh Thánh: tiên tri, Phao-lô, giải kinh. 44 bài học.</p>
-              </div>
-              <div class="course">
-                <div class="course-head">
-                  <h3><a href="/hoc-vien/#chung-chi-than-hoc">Chứng Chỉ Nghiên Cứu Thần Học</a></h3>
-                  <span class="lvl">Thirdmill · Chứng chỉ 3</span>
-                </div>
-                <p>Năm khóa thần học hệ thống: Đức Chúa Trời, Đấng Christ, Đức Thánh Linh. 42 bài học.</p>
-              </div>
-              <p style="color:var(--burgundy);font-weight:600;margin-top:14px">Tài liệu đồng hành tiếng Việt — cả 122 bài đều có thuật ngữ và câu hỏi học tập; 7 bài có bản tóm tắt chi tiết; 3 khóa đồng hành địa phương có 28 bài học.</p>
-              <p style="margin-top:18px"><a class="btn solid" href="/hoc-vien/">Xem toàn bộ lộ trình</a></p>
-            </div>
-          </div>
+          <p class="explore-row" style="display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center;font-size:16.5px;font-weight:600">
+            <a href="/bai-giang/">Bài Giảng</a>
+            <a href="/bach-khoa/">Bách Khoa</a>
+            <a href="/hoi-dap/">Hỏi Đáp</a>
+            <a href="/hoc-vien/">Học Viện</a>
+            <a href="/sach-noi.html">Sách Nói</a>
+            <a href="/thanh-ca/">Thánh Ca</a>
+          </p>
+          <p style="text-align:center;color:var(--ink-soft);font-size:14.5px;margin-top:14px">
+            <a href="/giao-ly/">Giáo Lý Hỏi Đáp</a> · <a href="/tap-chi/">Tạp Chí</a> · <a href="/danh-ba/">Danh Bạ Hội Thánh</a> · <a href="/lien-ket.html">Liên Kết</a> · <a href="https://youtube.com/@reformedvietnam" target="_blank" rel="noopener">YouTube</a>
+          </p>
+          <span id="giao-ly"></span><span id="bach-khoa"></span><span id="hoi-dap"></span><span id="hoc-vien"></span><span id="sach-noi"></span><span id="youtube"></span><span id="phan-khu"></span><span id="ket-noi"></span>
         </div>
       </section>
-
-      <section class="section" id="phan-khu">
-        <div class="wrap">
-          <div class="section-head">
-            <div class="rule"></div>
-            <h2>Một thư viện, mười một phân khu</h2>
-            <p>Mười một phân khu — tất cả đều đã mở và dùng được ngay.</p>
-          </div>
-          <div class="modules">
-            <a class="module" href="#thu-vien">
-              <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
-              <h3>Thư Viện Sách</h3>
-              <span class="meta"><span class="pill live">Có sẵn</span><span class="count">3.623 cuốn</span></span>
-            </a>
-            <a class="module" href="#giao-ly">
-              <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
-              <h3>Giáo Lý Hỏi Đáp</h3>
-              <span class="meta"><span class="pill live">Có sẵn</span><span class="count">107 câu</span></span>
-            </a>
-            <a class="module" href="#bach-khoa">
-              <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg></span>
-              <h3>Bách Khoa Thần Học</h3>
-              <span class="meta"><span class="pill live">Có sẵn</span><span class="count">Từ vựng hạt nhân</span></span>
-            </a>
-            <a class="module" href="#hoi-dap">
-              <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
-              <h3>Hỏi Đáp Cải Chánh</h3>
-              <span class="meta"><span class="pill live">Có sẵn</span><span class="count">Hỏi theo chủ đề</span></span>
-            </a>
-            <a class="module" href="/hoc-vien/">
-              <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-3.5"/><line x1="22" y1="10" x2="22" y2="16"/></svg></span>
-              <h3>Học Viện Cải Chánh</h3>
-              <span class="meta"><span class="pill ok">Có sẵn</span><span class="count">3 chứng chỉ · 14 khóa</span></span>
-            </a>
-            <a class="module" href="/suy-ngam/">
-              <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="M12 18a6 6 0 0 0 6-6c0-4-6-8-6-8s-6 4-6 8a6 6 0 0 0 6 6z" transform="translate(0 2) scale(0.92) translate(1 0)"/></svg></span>
-              <h3>Ân Điển Mỗi Ngày</h3>
-              <span class="meta"><span class="pill live">Có sẵn</span><span class="count">366 bài</span></span>
-            </a>
-            <a class="module" href="/kinh-thanh/">
-              <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg></span>
-              <h3>Học Kinh Thánh</h3>
-              <span class="meta"><span class="pill live">Có sẵn</span><span class="count">66 sách</span></span>
-            </a>
-            <a class="module" href="/bai-giang/">
-              <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1"/><line x1="12" y1="19" x2="12" y2="22"/></svg></span>
-              <h3>Thư Viện Bài Giảng</h3>
-              <span class="meta"><span class="pill live">Có sẵn</span><span class="count">14 bài giảng</span></span>
-            </a>
-            <a class="module" href="/thanh-ca/">
-              <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span>
-              <h3>Thánh Ca &amp; Thờ Phượng</h3>
-              <span class="meta"><span class="pill live">Có sẵn</span><span class="count">8 bài</span></span>
-            </a>
-            <a class="module" href="/tap-chi/">
-              <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0V9"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8z"/></svg></span>
-              <h3>Tạp Chí Cải Chánh</h3>
-              <span class="meta"><span class="pill live">Có sẵn</span><span class="count">3 bài</span></span>
-            </a>
-            <a class="module" href="/danh-ba/">
-              <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-              <h3>Danh Bạ Hội Thánh</h3>
-              <span class="meta"><span class="pill live">Có sẵn</span><span class="count">6 Hội Thánh</span></span>
-            </a>
-          </div>
-        </div>
-      </section>
-    
-      <section class="section" id="sach-noi">
-        <div class="wrap">
-          <div class="section-head">
-            <div class="rule"></div>
-            <h2>Sách Nói</h2>
-            <p>15 đầu sách, hơn 104 giờ nghe miễn phí trên Archive.org. Giọng đọc AI, bản dịch AI, chưa duyệt.</p>
-          </div>
-          <div class="modules">
-            <a class="module" href="https://archive.org/details/reformed-vietnam-audiobook-flavel-christlovely" target="_blank" rel="noopener">
-              <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="13" width="4.5" height="7" rx="1.6"/><rect x="16.5" y="13" width="4.5" height="7" rx="1.6"/></svg></span>
-              <h3>Đấng Christ Đáng Yêu Trọn Vẹn</h3>
-              <p>John Flavel — Đấng Christ đáng yêu trong thân vị và chức vụ của Ngài.</p>
-              <span class="meta"><span class="pill live">Nghe</span><span class="count">32:46</span></span>
-            </a>
-            <a class="module" href="https://archive.org/details/reformed-vietnam-audiobook-plumer-letter-death-child" target="_blank" rel="noopener">
-              <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="13" width="4.5" height="7" rx="1.6"/><rect x="16.5" y="13" width="4.5" height="7" rx="1.6"/></svg></span>
-              <h3>Thư Gửi Người Bạn Mất Con</h3>
-              <p>William S. Plumer — thư an ủi gửi người bạn vừa mất con thơ.</p>
-              <span class="meta"><span class="pill live">Nghe</span><span class="count">8:26</span></span>
-            </a>
-            <a class="module" href="https://archive.org/details/reformed-vietnam-audiobook-rutherford-cry-from-dead" target="_blank" rel="noopener">
-              <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="13" width="4.5" height="7" rx="1.6"/><rect x="16.5" y="13" width="4.5" height="7" rx="1.6"/></svg></span>
-              <h3>Tiếng Kêu Từ Kẻ Chết</h3>
-              <p>Samuel Rutherford — bài giảng Tiệc Thánh, mời gọi đến cùng Đấng Christ.</p>
-              <span class="meta"><span class="pill live">Nghe</span><span class="count">9:31</span></span>
-            </a>
-            <a class="module" href="https://archive.org/details/reformed-vietnam-audiobook-whitefield-barren-fig-tree" target="_blank" rel="noopener">
-              <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="13" width="4.5" height="7" rx="1.6"/><rect x="16.5" y="13" width="4.5" height="7" rx="1.6"/></svg></span>
-              <h3>Cây Vả Không Trái</h3>
-              <p>George Whitefield — bài giảng cảnh tỉnh về cây vả không trái.</p>
-              <span class="meta"><span class="pill live">Nghe</span><span class="count">9:15</span></span>
-            </a>
-            <a class="module" href="https://archive.org/details/reformed-vietnam-audiobook-baxter-chi-dan-nguoi-benh" target="_blank" rel="noopener">
-              <span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="13" width="4.5" height="7" rx="1.6"/><rect x="16.5" y="13" width="4.5" height="7" rx="1.6"/></svg></span>
-              <h3>Lời Chỉ Dẫn Ngắn Cho Người Bệnh</h3>
-              <p>Richard Baxter — chỉ dẫn cho người bệnh thiếu vắng mục sư.</p>
-              <span class="meta"><span class="pill live">Nghe</span><span class="count">12:17</span></span>
-            </a>
-          </div>
-          <p style="margin-top:16px;color:var(--ink-soft);font-size:15px">Nghe thêm: <a href="https://archive.org/details/reformed-vietnam-audiobook-bonar-followlamb" target="_blank" rel="noopener">Theo Chiên Con · 117 phút</a> · <a href="https://archive.org/details/reformed-vietnam-audiobook-owen-mortification" target="_blank" rel="noopener">Giết Chết Tội Lỗi · 4 giờ 54 phút</a> · <a href="https://archive.org/details/reformed-vietnam-audiobook-sibbes-bruised-reed" target="_blank" rel="noopener">Cây Sậy Dập · 5 giờ 2 phút</a></p>
-          <p style="margin-top:18px"><a class="btn solid" href="/sach-noi.html">Tất cả sách nói →</a></p>
-          <p style="color:var(--ink-soft);font-size:14.5px;margin-top:10px">Cả 15 đầu sách đều đã có trên Archive.org.</p>
-        </div>
-      </section>
-
-      <section class="section" id="youtube">
-        <div class="wrap">
-          <div class="section-head">
-            <div class="rule"></div>
-            <h2>Kênh YouTube</h2>
-            <p>Sách nói dạng video và các video Phúc Âm của Thư Viện Cải Chánh — đăng ký kênh để nhận video mới.</p>
-          </div>
-          <div style="max-width:640px"><div style="position:relative;padding-top:56.25%;border-radius:10px;overflow:hidden;background:#000"><iframe style="position:absolute;inset:0;width:100%;height:100%;border:0" src="https://www.youtube-nocookie.com/embed/JsCwhVn0qC4" title="Lời chỉ dẫn ngắn cho người bệnh — Richard Baxter | Sách nói" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe></div><p style="margin-top:10px;font-size:15px"><strong>Video mới nhất:</strong> Lời chỉ dẫn ngắn cho người bệnh — Richard Baxter | Sách nói</p></div>
-          <p style="margin-top:16px"><a class="btn solid" href="https://youtube.com/@reformedvietnam" target="_blank" rel="noopener">Mở kênh YouTube →</a></p>
-          <p style="color:var(--ink-soft);font-size:14.5px;margin-top:10px">youtube.com/@reformedvietnam</p>
-        </div>
-      </section>
-
-      <section class="section" id="ket-noi">
-        <div class="wrap">
-          <div class="section-head">
-            <div class="rule"></div>
-            <h2>Kết nối với chúng tôi</h2>
-            <p>Theo dõi Reformed Vietnam trên các nền tảng — sách mới, sách nói, video và danh ngôn mỗi tuần.</p>
-          </div>
-          <div class="channels">
-            <a class="channel" href="https://www.facebook.com/profile.php?id=61587505389829" target="_blank" rel="noopener"><span class="ic ic-fb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></span><span><b>Facebook</b><span class="handle">Trang Reformed Vietnam</span><span class="note">Bài đăng, danh ngôn và reels</span></span></a>
-            <a class="channel" href="https://youtube.com/@reformedvietnam" target="_blank" rel="noopener"><span class="ic ic-yt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></span><span><b>YouTube</b><span class="handle">@reformedvietnam</span><span class="note">Sách nói dạng video</span></span></a>
-            <a class="channel" href="https://www.tiktok.com/@reformed.vietnam" target="_blank" rel="noopener"><span class="ic ic-tt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></span><span><b>TikTok</b><span class="handle">@reformed.vietnam</span><span class="note">Video ngắn</span></span></a>
-            <a class="channel" href="https://www.threads.net/@reformedvietnam" target="_blank" rel="noopener"><span class="ic ic-th"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"/></svg></span><span><b>Threads</b><span class="handle">@reformedvietnam</span><span class="note">Danh ngôn và tin sách mới</span></span></a>
-            <a class="channel" href="https://www.instagram.com/reformedvietnam" target="_blank" rel="noopener"><span class="ic ic-ig"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span><span><b>Instagram</b><span class="handle">@reformedvietnam</span><span class="note">Bìa sách và danh ngôn</span></span></a>
-            <a class="channel" href="https://open.spotify.com/show/0uNIEUJtUUic9FYsu2rj8k" target="_blank" rel="noopener"><span class="ic ic-sp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></span><span><b>Spotify</b><span class="handle">Sách Nói Cải Chánh</span><span class="note">153 tập sách nói</span></span></a>
-            <a class="channel" href="https://archive.org/search?query=creator%3A%22Reformed+Vietnam%22" target="_blank" rel="noopener"><span class="ic ic-ia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.667 22.884V24H1.333v-1.116zm-.842-1.675v1.396H2.175v-1.396zM4.233 6.14l.234.118.118 1.882.117 3.058v2.941l-.117 3.666-.02 2.47-.332.098H3.062l-.352-.098-.136-2.47-.118-3.646v-2.941l.118-3.078.107-1.892.244-.107zm16.842 0l.235.118.117 1.882.117 3.058v2.941l-.117 3.666-.02 2.47-.332.098h-1.171l-.352-.098-.137-2.47-.117-3.646v-2.941l.117-3.078.108-1.892.244-.107zm-11.79 0l.235.118.117 1.882.117 3.058v2.941l-.117 3.666-.02 2.47-.331.098H8.114l-.352-.098-.136-2.47-.117-3.646v-2.941l.117-3.078.107-1.892.244-.107zm6.457 0l.234.118.117 1.882.118 3.058v2.941l-.118 3.666-.019 2.47-.332.098H14.57l-.351-.098-.137-2.47-.117-3.646v-2.941l.117-3.078.108-1.892.244-.107zm6.083-2.511V5.58H2.175V3.628zM11.798 0l10.307 2.347-.413.723H1.951l-.618-.587Z"/></svg></span><span><b>Archive.org</b><span class="handle">Nghe sách nói</span><span class="note">Toàn bộ sách nói miễn phí</span></span></a>
-            <a class="channel" href="/tai-ung-dung.html"><span class="ic" style="background:#3ddc84"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg></span><span><b>Ứng dụng Android</b><span class="handle">Tải miễn phí · v1.0</span><span class="note">Đọc sách, nghe sách nói trên điện thoại</span></span></a>
-          </div>
-        </div>
-      </section>
-
 
     </main>
 
@@ -1184,9 +817,6 @@
             <h4>Học tập</h4>
             <ul>
               <li><a href="#thu-vien">Thư Viện Sách</a></li>
-              <li><a href="#giao-ly">Giáo Lý Hỏi Đáp</a></li>
-              <li><a href="#bach-khoa">Bách Khoa Thần Học</a></li>
-              <li><a href="#hoc-vien">Học Viện Cải Chánh</a></li>
               <li><a href="/ai-dung-sau-trang-nay.html">Tuyên Xưng Đức Tin</a></li>
             </ul>
           </div>
@@ -1194,8 +824,7 @@
             <h4>Đời sống</h4>
             <ul>
               <li><a href="#tinh-nguyen">Ân Điển Mỗi Ngày</a></li>
-              <li><a href="#sach-noi">Sách Nói</a></li>
-              <li><a href="#hoi-dap">Hỏi Đáp Cải Chánh</a></li>
+              <li><a href="/sach-noi.html">Sách Nói</a></li>
               <li><a href="/bai-giang/">Bài Giảng</a></li>
               <li><a href="/thanh-ca/">Thánh Ca &amp; Thờ Phượng</a></li>
             </ul>
@@ -1205,27 +834,12 @@
             <ul>
               <li><a href="mailto:reformedvn@gmail.com">reformedvn@gmail.com</a></li>
               <li><a href="mailto:reformedvn@gmail.com?subject=B%C3%A1o%20l%E1%BB%97i%20b%E1%BA%A3n%20d%E1%BB%8Bch">Báo lỗi bản dịch</a></li>
-              <li><a href="mailto:reformedvn@gmail.com?subject=B%E1%BA%A3n%20quy%E1%BB%81n">Liên hệ bản quyền / gỡ nội dung</a></li>
-                            <li><a href="https://www.facebook.com/profile.php?id=61587505389829" target="_blank" rel="noopener">Facebook — Reformed Vietnam</a></li>
-              <li><a href="https://youtube.com/@reformedvietnam" target="_blank" rel="noopener">YouTube — @reformedvietnam</a></li>
-              <li><a href="https://www.tiktok.com/@reformed.vietnam" target="_blank" rel="noopener">TikTok — @reformed.vietnam</a></li>
-              <li><a href="https://www.threads.net/@reformedvietnam" target="_blank" rel="noopener">Threads — @reformedvietnam</a></li>
-              <li><a href="https://www.instagram.com/reformedvietnam" target="_blank" rel="noopener">Instagram — @reformedvietnam</a></li>
-              <li><a href="https://open.spotify.com/show/0uNIEUJtUUic9FYsu2rj8k" target="_blank" rel="noopener">Spotify — Sách Nói Cải Chánh (153 tập)</a></li>
-              <li><a href="https://archive.org/search?query=creator%3A%22Reformed+Vietnam%22" target="_blank" rel="noopener">Archive.org — Nghe sách nói</a></li>
+              <li><a href="https://www.facebook.com/profile.php?id=61587505389829" target="_blank" rel="noopener">Facebook</a></li>
+              <li><a href="https://youtube.com/@reformedvietnam" target="_blank" rel="noopener">YouTube</a></li>
+              <li><a href="https://www.tiktok.com/@reformed.vietnam" target="_blank" rel="noopener">TikTok</a></li>
+              <li><a href="/tai-ung-dung.html">Tải ứng dụng</a></li>
             </ul>
           </div>
-        </div>
-        <div class="share-bar" style="padding-top:22px">
-          <span class="share-lbl">Chia sẻ trang này</span>
-          <a class="share-btn fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Freformedvietnam.com%2F" target="_blank" rel="noopener" aria-label="Chia sẻ lên Facebook">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.2h2.4l.4-2.8h-2.8V9.2c0-.8.2-1.4 1.4-1.4h1.5V5.3c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2H8v2.8h2.5V21h3z"/></svg>
-            Facebook
-          </a>
-          <a class="share-btn zalo" href="https://sp.zalo.me/share_inline?url=https%3A%2F%2Freformedvietnam.com%2F" target="_blank" rel="noopener" aria-label="Chia sẻ qua Zalo">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.5 0-2.9-.4-4.1-1L3 20l1.1-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg>
-            Zalo
-          </a>
         </div>
         <div class="foot-bottom">
           <span>© 2026 Reformed Vietnam</span>
@@ -1234,6 +848,18 @@
       </div>
     </footer>
 
+    <script>
+      /* Counts single-source: /translations/index-lite.json (static fallback in HTML) */
+      (function () {
+        fetch("/translations/index-lite.json").then(function (r) { return r.json(); }).then(function (d) {
+          if (!Array.isArray(d) || !d.length) return;
+          var rev = d.filter(function (x) { return x.review_status === "reviewed"; }).length;
+          var fmt = function (n) { return n.toLocaleString("vi-VN"); };
+          document.querySelectorAll("[data-rv-count]").forEach(function (el) { el.textContent = fmt(d.length); });
+          document.querySelectorAll("[data-rv-reviewed]").forEach(function (el) { el.textContent = fmt(rev); });
+        }).catch(function () {});
+      })();
+    </script>
     <button class="to-top" id="toTop" type="button" aria-label="Về đầu trang">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
     </button>
@@ -1305,7 +931,7 @@
         }
         catPrev.addEventListener("click", function () { if (catIdx > 0) { catIdx--; renderCat(); } });
         catNext.addEventListener("click", function () { if (catIdx < catechism.length - 1) { catIdx++; renderCat(); } });
-        renderCat();
+        if (catQ) renderCat();
 
         /* ---------- encyclopedia ---------- */
         var terms = [
@@ -1368,7 +994,7 @@
           var btns = termList.querySelectorAll("button");
           btns.forEach(function (b) { b.classList.toggle("active", b.getAttribute("data-term") === name); });
         }
-        terms.forEach(function (t) {
+        if (termList) terms.forEach(function (t) {
           var b = document.createElement("button");
           b.type = "button";
           b.setAttribute("data-term", t.name);
@@ -1453,8 +1079,7 @@
               body.appendChild(tt); body.appendChild(d);
               btn.appendChild(tag); btn.appendChild(body);
               btn.addEventListener("click", function () {
-                selectTerm(t.name);
-                document.getElementById("bach-khoa").scrollIntoView({ behavior: "smooth" });
+                location.href = "/bach-khoa/";
                 searchResults.classList.remove("open");
               });
               searchResults.appendChild(btn);
@@ -1470,7 +1095,7 @@
             body2.appendChild(t2);
             btn2.appendChild(tag2); btn2.appendChild(body2);
             btn2.addEventListener("click", function () {
-              document.getElementById("hoi-dap").scrollIntoView({ behavior: "smooth" });
+              location.href = "/hoi-dap/";
               searchResults.classList.remove("open");
             });
             searchResults.appendChild(btn2);
@@ -1531,9 +1156,8 @@
       if (dd && dd.childNodes[0]) dd.childNodes[0].textContent = days[wd] + ", " + t.d + " tháng " + t.m + ", " + t.y + " · Bài ngày " + t.d + "/" + t.m + " trong “Sổ Séc Của Đức Tin” (1888) — bài “" + e.title + "”";
       var v = document.getElementById("devVerse"); if (v) v.textContent = "“" + e.verse + "”";
       var rf = document.getElementById("devRef"); if (rf) rf.textContent = e.ref;
-      var p1 = document.getElementById("devP1"), p2 = document.getElementById("devP2");
-      if (p1 && e.paras[0]) p1.textContent = e.paras[0];
-      if (p2) { if (e.paras[1]) { p2.textContent = e.paras[1]; p2.style.display = ""; } else { p2.style.display = "none"; } }
+      var p1 = document.getElementById("devP1");
+      if (p1) { var s = (e.p1 || "").split(/(?<=[.!?])\s+/).slice(0, 2).join(" "); p1.textContent = s; }
       var link = document.getElementById("devTodayLink");
       if (link) link.setAttribute("href", "/suy-ngam/" + pad(t.m) + "-" + pad(t.d) + ".html");
     }

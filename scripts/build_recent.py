@@ -15,11 +15,16 @@ after the boundary (2026-11-06 onward) are listed, newest first.
 Outputs (all committed):
   1. tools/recent-books.json — top 30, machine-readable, reused by
      tools/vi_books.py for the "Moi them gan day" block on ban-dich/.
-  2. A "Sach moi them" section (top 12) injected into index.html and
-     hub.html, right before the giao-ly section, between
+  2. A "Sach moi them" section (top 12) injected into hub.html only,
+     right before the giao-ly section, between
      <!-- RV-RECENT-START --> / <!-- RV-RECENT-END --> markers
-     (re-running replaces the block in place). index.html is also copied
-     to ~/workspace/your_files/reformed-vietnam-phase-a/index.html,
+     (re-running replaces the block in place). Since the compact
+     homepage (2026-12-12) index.html carries its own short recent list
+     inside the library section and must NOT be auto-injected — doing so
+     would re-bloat it and nest sections. Update that list by hand (or
+     extend this script to emit the compact form) after each round.
+     index.html is also copied to
+     ~/workspace/your_files/reformed-vietnam-phase-a/index.html,
      the standing Phase-A mirror.
 
 Re-run after each translation round lands to refresh the list.
@@ -180,7 +185,8 @@ def main():
         json.dump(payload, fh, ensure_ascii=False, indent=1)
         fh.write("\n")
     block = section_html(top[:TOP_HOME])
-    for path in ("index.html", "hub.html"):
+    # Compact homepage: never auto-inject index.html (see docstring).
+    for path in ("hub.html",):
         print(path, inject(path, block))
     mirror = os.path.expanduser(
         "~/workspace/your_files/reformed-vietnam-phase-a/index.html")
