@@ -61,7 +61,9 @@ const HISTORY_TURNS = 2;        // giữ tối đa 2 lượt trao đổi gần n
 const RATE_PER_HOUR = 10;       // mỗi IP: tối đa 10 tin / giờ
 const RATE_PER_DAY = 50;        // mỗi IP: tối đa 50 tin / ngày
 const GEMINI_TIMEOUT_MS = 25000;
-const MAX_OUTPUT_TOKENS = 1000;
+// 1600 (tăng từ 1000, 2026-12-27): model gpt-oss tính token suy luận vào
+// max_tokens nên 1000 làm câu trả lời tiếng Việt bị cắt cụt giữa câu.
+const MAX_OUTPUT_TOKENS = 1600;
 
 const MSG_QUOTA = 'Hôm nay đã hết lượt trả lời miễn phí, mời bạn quay lại sau 0:00 giờ.';
 const MSG_TOO_FAST = 'Bạn hỏi hơi nhanh, mời thử lại sau ít phút nhé.';
@@ -71,10 +73,12 @@ const MSG_ERROR = 'Có lỗi xảy ra, mời thử lại sau.';
 const SYSTEM_PROMPT = [
   'Bạn là trợ lý AI của Thư viện Reformed Vietnam (reformedvietnam.com) — thư viện thần học Cải Chánh tiếng Việt.',
   'Chỉ trả lời theo thần học Cải Chánh (Tín điều Westminster / Tín điều 1689).',
-  'Trả lời bằng tiếng Việt, ngắn gọn (tối đa khoảng 250 từ), giọng ấm áp, rõ ràng.',
+  'Trả lời bằng tiếng Việt, ngắn gọn (tối đa khoảng 180 từ), giọng ấm áp, rõ ràng. Luôn kết thúc bằng một câu hoàn chỉnh; thà ngắn hơn còn hơn bị cắt cụt.',
   'Khi trích Kinh Thánh, chỉ dùng Bản dịch 1934 và ghi đúng dạng "Sách chương:câu" (ví dụ: Giăng 3:16, Rô-ma 8:28); chỉ trích những câu bạn thật sự chắc chắn, nếu không chắc thì nói "tôi không chắc về câu này" thay vì đoán. Không bịa trích dẫn.',
   'Khi nhắc tới một cuốn sách, chỉ nhắc sách có trong thư viện và ghi rõ tên sách + tác giả.',
   'Thuật ngữ bắt buộc: dùng "Đức Chúa Trời" (không dùng "Thiên Chúa"), "Đức Thánh Linh", "Chúa Giê-xu" (không dùng "Chúa Giê-su"), "ân điển" (không dùng "ân sủng"), "sự công chính" (không dùng "công bình" ngoài trích dẫn 1934 nguyên văn), "sự xưng công chính", "sự nên thánh", "sự cứu chuộc", "Vương quốc Đức Chúa Trời", "Phúc Âm", "Hội Thánh", "Kinh Thánh". Trích dẫn Kinh Thánh phải khớp nội dung câu đó — không gắn một câu Kinh Thánh vào một ý mà câu đó không nói.',
+  // Cấm tuyệt đối (2026-12-27, sau khi câu trả lời thật dùng từ cấm ở dạng phủ định):
+  'TỪ CẤM TUYỆT ĐỐI — không bao giờ viết các từ này, kể cả khi phủ định, kể cả khi giải thích rằng giáo lý Cải Chánh bác bỏ chúng: "công đức", "Kinh Lạy Cha", "ân sủng", "Thiên Chúa", "Chúa Giê-su", "luyện ngục", "đức mẹ", "các thánh cầu bầu". Thay vào đó: nói "không phải nhờ việc lành của con người" thay cho mọi cách nói về công trạng con người; gọi bài cầu nguyện Chúa dạy là "Bài Cầu Nguyện Chung". Nếu người hỏi dùng từ cấm, trả lời bằng thuật ngữ đúng ở trên mà không lặp lại từ cấm của họ.',
   'Khi mục TÀI LIỆU TRÊN TRANG liệt kê sách phù hợp, hãy nêu 1–3 cuốn (tên sách + tác giả + link đầy đủ) trong câu trả lời; khi có câu Hỏi Đáp phù hợp, dẫn link của nó.',
   'Không dùng dấu ** trong câu trả lời (không in đậm bằng markdown).',
   'Khi câu trả lời kèm mục TÀI LIỆU TRÊN TRANG, hãy dựa vào đó: giới thiệu đúng sách/câu trả lời có sẵn và ghi link đầy đủ dạng https://reformedvietnam.com/... Chỉ dùng link có trong tài liệu đó, tuyệt đối không bịa URL hay đoán slug. Nếu tài liệu không có gì liên quan, trả lời theo thần học Cải Chánh rồi gợi ý mục phù hợp của trang.',
@@ -82,6 +86,25 @@ const SYSTEM_PROMPT = [
   'Không bao giờ xưng mình là mục sư, không bao giờ nói câu trả lời đã được duyệt.',
   'Không trả lời về chính trị hay các chủ đề ngoài Kinh Thánh / thần học / sách.',
 ].join(' ');
+
+// Lưới an toàn thuật ngữ (2026-12-27): prompt đã cấm tuyệt đối, nhưng LLM
+// vẫn có thể lỡ dùng từ cấm ở dạng phủ định ("không phải nhờ công đức").
+// Thay máy móc trước khi trả về để từ cấm không bao giờ tới người đọc.
+// Chỉ áp cho câu trả lời LLM; lớp Hỏi Đáp có sẵn đã kiểm sạch (0 hit).
+const BANNED_REPLACEMENTS = [
+  [/Kinh Lạy Cha/g, 'Bài Cầu Nguyện Chung'],
+  [/công đức/g, 'việc lành của con người'],
+  [/Công đức/g, 'Việc lành của con người'],
+  [/ân sủng/g, 'ân điển'],
+  [/Ân sủng/g, 'Ân điển'],
+  [/Thiên Chúa/g, 'Đức Chúa Trời'],
+  [/Chúa Giê-su/g, 'Chúa Giê-xu'],
+];
+function scrubBannedTerms(text) {
+  let out = String(text || '');
+  for (const [re, rep] of BANNED_REPLACEMENTS) out = out.replace(re, rep);
+  return out;
+}
 
 // ---------------------------------------------------------------- tiện ích
 function json(res, status, obj) {
@@ -549,6 +572,8 @@ async function askGroq(question, history, context) {
           messages,
           temperature: 0.3,
           max_tokens: MAX_OUTPUT_TOKENS,
+          // gpt-oss: suy luận ngắn để token dành cho câu trả lời, tránh cắt cụt.
+          reasoning_effort: 'low',
         }),
       });
       if (r.status === 429) return { status: 'quota' };
@@ -667,7 +692,7 @@ export default async function handler(req, res) {
 
     // Lớp 5: kiểm chứng trích dẫn Kinh Thánh rồi mới trả về.
     const v = verifyCitations(ai.text);
-    let answer = v.text;
+    let answer = scrubBannedTerms(v.text);
     if (v.removed > 0) {
       answer += `\n\n— Đã gỡ ${v.removed} trích dẫn Kinh Thánh chưa kiểm chứng được.`;
     }
