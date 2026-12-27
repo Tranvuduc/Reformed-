@@ -351,7 +351,7 @@ def _pretty(n):
     return f"{m.group(4)} {m.group(3)} ({m.group(1)}\u2013{m.group(2) or ''})" if m else n
 for _a in authors.values(): _a["name"] = _pretty(_a["name"])
 
-urls = ["", "about.html", "tac-gia.html", "tieng-viet.html"]
+urls = ["", "tac-gia.html", "tieng-viet.html"]
 count_b = 0
 PLAIN_B = []
 NR = set(books.get('noread', []))
@@ -508,8 +508,8 @@ open("duyet.html", "w", encoding="utf-8").write(_d)  # internal review dashboard
 rv = [r for r in mg["vn"] if r["id"].startswith("rv-")]
 vnb = [r for r in mg["vn"] if r.get("vnb")]
 oth = [r for r in mg["vn"] if not r.get("au") and not r["id"].startswith("rv-") and not r.get("vnb")]
-rvl = "".join(bcard(r["vi"]["t"], r["a"], r["url"], badge="AI, ch\u01b0a duy\u1ec7t", kicker="B\u1ea3n d\u1ecbch RV", dl=(r["epub"], "EPUB"), fmt="epub") for r in rv)
-vnbl = "".join(bcard(r["vi"]["t"], r["a"], r["url"], badge="AI, ch\u01b0a duy\u1ec7t", kicker="B\u1ea3n d\u1ecbch", fmt="app") for r in vnb)
+rvl = "".join(bcard(r["vi"]["t"], r["a"], r["url"], kicker="B\u1ea3n d\u1ecbch RV", dl=(r["epub"], "EPUB"), fmt="epub") for r in rv)
+vnbl = "".join(bcard(r["vi"]["t"], r["a"], r["url"], kicker="B\u1ea3n d\u1ecbch", fmt="app") for r in vnb)
 vn = "".join(bcard(r["vi"]["t"], r["a"], r["url"], kicker="Li\u00ean k\u1ebft ngo\u00e0i", ext=True, fmt="ext") for r in oth)
 _allrv = rvl + vnbl
 nrv = len(rv) + len(vnb)
